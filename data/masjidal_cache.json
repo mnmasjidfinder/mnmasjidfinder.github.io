@@ -481,43 +481,6 @@
   }
  },
  {
-  "id": "yLjOjbAQ",
-  "uuid": "ec91ce6c-23a4-4c9e-be43-2e8669d29482",
-  "name": "Bilal Oromo Dawa Center",
-  "address": "7200 University Ave NE",
-  "city": "Fridley",
-  "state": "Minnesota",
-  "country": "US",
-  "longitude": "-93.2647",
-  "latitude": "45.0993",
-  "zipcode": "55432",
-  "phone": "7633001273",
-  "meta": "-",
-  "email": "omarsabri24mall@gmail.com",
-  "website_url": "-",
-  "event_url": "-",
-  "donation_url": "-",
-  "audio_url": "-",
-  "prayer_timing_url": "-",
-  "app_premium_features": false,
-  "premium_features": {
-   "app": false,
-   "slideshow": false,
-   "donation_app": false
-  },
-  "is_shell_account": false,
-  "iqamah_settings": {
-   "athan": {
-    "enabled": false,
-    "fajr_offset": 0,
-    "zuhr_offset": 0,
-    "asr_offset": 0,
-    "maghrib_offset": 0,
-    "isha_offset": 0
-   }
-  }
- },
- {
   "id": "XAlzz8Kb",
   "uuid": "e691d44d-c31e-4a8b-a1af-7153b6e669e8",
   "name": "Brooklyn Park Islamic Center",
