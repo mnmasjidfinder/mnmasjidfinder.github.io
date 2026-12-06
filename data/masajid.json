@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T08:59-06:00",
- "osm": "live",
+ "generated_at": "2026-12-06T12:45-06:00",
+ "osm": "cached",
  "count": 97,
  "mosques": [
   {
@@ -11667,8 +11667,11 @@
    "region": "Southern Minnesota",
    "id": "rochester-muslim-community-circle-rochester",
    "events": [],
-   "sources": [],
+   "sources": [
+    "wp-events"
+   ],
    "errors": [],
+   "events_wp": "http://www.rmccmn.org",
    "days": [
     {
      "date": "Sunday, Dec 6, 2026",
