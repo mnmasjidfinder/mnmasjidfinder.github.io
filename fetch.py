@@ -260,6 +260,19 @@ def minutes(s: str | None) -> int | None:
 
 # ---------------------------------------------------------------- sources
 
+def _midday(t):
+    """A Jumu'ah time that can be real (11:00 AM-5:00 PM); placeholders like 12:00 AM are not."""
+    return 660 <= (minutes(t) or 0) <= 1020
+
+
+def _jumuah_fix(t):
+    """'1:30 AM' is a typo for 1:30 PM; anything else outside midday (12:00 AM, 11:30 PM) is dropped."""
+    m = minutes(t)
+    if m is not None and 60 <= m < 240:
+        t = fmt12(m // 60 + 12, m % 60)
+    return t if t and _midday(t) else None
+
+
 def src_masjidal(mid: str, today: dt.date):
     d0 = today.isoformat()
     d1 = (today + dt.timedelta(days=6)).isoformat()
@@ -283,8 +296,9 @@ def src_masjidal(mid: str, today: dt.date):
         })
         if not jumuah:
             for k in sorted(q):
-                if k.startswith("jummah") and norm_time(q[k]) and norm_time(q[k]) not in [j["start"] for j in jumuah]:
-                    jumuah.append({"khutbah": None, "iqamah": None, "start": norm_time(q[k])})
+                t = _jumuah_fix(norm_time(q[k])) if k.startswith("jummah") else None
+                if t and t not in [j["start"] for j in jumuah]:
+                    jumuah.append({"khutbah": None, "iqamah": None, "start": t})
     return {"days": days, "jumuah": jumuah, "source": "Masjidal (set by masjid)"}
 
 
@@ -295,7 +309,7 @@ def src_masjidal_jumuah(mid):
     blk = re.search(r'class="testing-sec"(.*?)</ul>', h, re.S)
     out = []
     for t, _n in re.findall(r"<b>\s*([^<]*?)\s*</b>\s*<p[^>]*>\s*Jum[a-z']*\s*(\d)", blk.group(1) if blk else "", re.I):
-        t = norm_time(t)
+        t = _jumuah_fix(norm_time(t))
         if t and t not in [x["start"] for x in out]:
             out.append({"start": t})
     return out
@@ -677,7 +691,8 @@ def find_same(m, mosques, near_km=0.06):
             continue
         d = km(m["lat"], m["lon"], o["lat"], o["lon"])
         ka, kb = addr_key(m.get("address")), addr_key(o.get("address"))
-        if ka and ka == kb and d < 3:
+        za, zb = re.findall(r"\b(5[56]\d{3})\b", m.get("address") or ""), re.findall(r"\b(5[56]\d{3})\b", o.get("address") or "")
+        if ka and ka == kb and (d < 3 or (za and zb and za[-1] == zb[-1])):  # same street address (map points can be off)
             return o
         if m.get("from_directory") and o.get("from_directory"):
             continue
@@ -687,6 +702,61 @@ def find_same(m, mosques, near_km=0.06):
         if cm and cm == co and d < 10:
             return o
     return None
+
+
+# ---------------------------------------------------------------- USA Masjid Finder (sister site)
+
+USA_FEED = "https://usamasjidfinder.github.io/data/masajid.json"
+# What a matched masjid may take from the USA site when MN has nothing of its own for it.
+USA_FILL = ["iqamah_rules", "iqamah_rules_source", "adhan_calc", "jumuah_only", "jumuah_info", "starts", "timetables",
+            "phone", "website"]
+
+
+def load_usa_feed():
+    """Minnesota masajid as published by usamasjidfinder.github.io. Cached for when it's down."""
+    cache = DATA / "usa_feed_cache.json"
+    try:
+        d = http_json(USA_FEED, timeout=90)
+        mn = [m for m in d.get("mosques", []) if m.get("state") == "MN"]
+        if len(mn) < 50:
+            raise RuntimeError(f"only {len(mn)} Minnesota masajid in the feed")
+        cache.write_text(json.dumps(mn, indent=1, ensure_ascii=False))
+        log(f"USA Masjid Finder: {len(mn)} Minnesota masajid")
+        return mn
+    except Exception as e:
+        log(f"USA Masjid Finder feed unavailable ({str(e)[:60]}), using cache")
+        return json.loads(cache.read_text()) if cache.exists() else []
+
+
+def usa_to_mosque(u):
+    m = {k: u[k] for k in ("name", "aka", "address", "city", "lat", "lon", "phone", "website", "masjidal_id",
+                           "mohid_url", "events") + tuple(USA_FILL) if u.get(k) not in (None, "", [], {})}
+    m["from_usa"] = True
+    # community-entered or hand-entered Jumu'ah carries over with its source; live feeds are re-read here
+    src = u.get("jumuah_source") or ""
+    if u.get("jumuah") and not src.startswith(("Masjidal", "Mohid", "MasjidDashboard", "My-Masjid", "Masjidbox")):
+        m["jumuah"] = [{k: j[k] for k in ("start", "khutbah", "iqamah") if j.get(k)} for j in u["jumuah"]]
+        m["jumuah_source"] = src + ", via USA Masjid Finder"
+    return m
+
+
+def merge_usa_feed(mosques, feed, exclude=()):
+    added = 0
+    for u in feed:
+        d = usa_to_mosque(u)
+        if u.get("id") in exclude or u.get("name") in exclude:
+            continue
+        tgt = find_same(d, mosques)
+        if tgt is None:
+            mosques.append(d)
+            added += 1
+            continue
+        for k in USA_FILL:
+            if d.get(k) and not tgt.get(k):
+                tgt[k] = d[k]
+        if d.get("jumuah") and not tgt.get("jumuah"):
+            tgt["jumuah"], tgt["jumuah_source"] = d["jumuah"], d["jumuah_source"]
+    log(f"USA Masjid Finder: {added} Minnesota masajid added that MN didn't list")
 
 
 def build_list():
@@ -736,6 +806,9 @@ def build_list():
             tgt.update({k: v for k, v in s.items() if v is not None})
         else:
             mosques.append(s)
+    # 3. Minnesota masajid from USA Masjid Finder (PrayersConnect listings, community Jumu'ah, iqamah rules).
+    #    Runs last, so it only adds masajid MN doesn't list and fills in what MN has nothing for.
+    merge_usa_feed(mosques, load_usa_feed(), set(seed_file.get("exclude_usa", [])))
     for m in mosques:
         if not m.get("city") and m.get("lat") is not None:
             m["city"] = geo.city(m["lat"], m["lon"])
@@ -750,6 +823,7 @@ def build_list():
 
 def enrich(m, today):
     m.setdefault("events", [])
+    m["events"] += [dict(e) for e in m.pop("seed_events", None) or []]  # dated notices typed into the seed
     m["sources"] = []
     m["errors"] = []
     if m.get("website") and not (m.get("masjidal_id") and m.get("events_wp")):
@@ -800,7 +874,8 @@ def enrich(m, today):
         for j in m["jumuah"]:
             j["start"] = norm_time(j.get("start") or j.get("khutbah") or j.get("iqamah"))
         m["jumuah_source"] = "Entered by hand" + (f" – {m['jumuah_note']}" if m.get("jumuah_note") else "")
-    if not m.get("days") and m.get("lat") is not None:
+    # masajid with iqamah rules, their own adhan settings or Jumu'ah only are calculated by the page itself
+    if not m.get("days") and m.get("lat") is not None and not (m.get("iqamah_rules") or m.get("adhan_calc") or m.get("jumuah_only")):
         m["days"] = [{"date": (today + dt.timedelta(days=i)).strftime("%A, %b %-d, %Y"),
                       "adhan": calc_times(today + dt.timedelta(days=i), m["lat"], m["lon"]),
                       "iqamah": {}} for i in range(7)]

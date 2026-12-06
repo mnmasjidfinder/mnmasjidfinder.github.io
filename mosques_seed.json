@@ -1,5 +1,5 @@
 {
-  "_help": "Extra mosques and per-mosque overrides. Entries are matched to OpenStreetMap results by 'osm_id' (e.g. 'way/93122458'), by exact 'name', or by location (within 80 m). Any field here wins over OSM. An 'address' with no lat/lon is geocoded automatically. Optional live sources: masjidal_id (from a timing.athanplus.com / masjidal.com widget), mohid_url (us.mohid.co page), events_wp (WordPress site running The Events Calendar). Hand-entered Jumu'ah: \"jumuah\": [{\"khutbah\": \"12:30 PM\", \"iqamah\": \"1:00 PM\"}] plus \"jumuah_note\". 'ref' records where the facts came from. Daily Jumu'ah check for a hand-entered time: \"jumuah_watch\": {\"url\": \"<page>\", \"seen\": [\"12:30 PM\"]} raises a GitHub issue when the page's Jumu'ah times change (the site keeps the hand entry); use \"label\": \"<regex>\" instead of \"seen\" to take the page's time automatically.",
+  "_help": "Extra mosques and per-mosque overrides. Entries are matched to OpenStreetMap results by 'osm_id' (e.g. 'way/93122458'), by exact 'name', or by location (within 80 m). Any field here wins over OSM. An 'address' with no lat/lon is geocoded automatically. Optional live sources: masjidal_id (from a timing.athanplus.com / masjidal.com widget), mohid_url (us.mohid.co page), events_wp (WordPress site running The Events Calendar). Hand-entered Jumu'ah: \"jumuah\": [{\"khutbah\": \"12:30 PM\", \"iqamah\": \"1:00 PM\"}] plus \"jumuah_note\". 'ref' records where the facts came from. Daily Jumu'ah check for a hand-entered time: \"jumuah_watch\": {\"url\": \"<page>\", \"seen\": [\"12:30 PM\"]} raises a GitHub issue when the page's Jumu'ah times change (the site keeps the hand entry); use \"label\": \"<regex>\" instead of \"seen\" to take the page's time automatically. Minnesota masajid from USA Masjid Finder (usamasjidfinder.github.io) are merged in daily: new ones are added, and existing ones only get what they're missing. To leave one out, put its USA name in \"exclude_usa\".",
   "exclude_masjidal": [
     "Vdwg9ode",
     "wAaDPXL1"
@@ -166,5 +166,6 @@
       "website": "https://mankatoislamiccenter.org",
       "ref": "https://causeiq.com/organizations/mankato-islamic-center,450952840"
     }
-  ]
+  ],
+  "exclude_usa": []
 }
