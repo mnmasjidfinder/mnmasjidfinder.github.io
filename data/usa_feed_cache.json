@@ -773,14 +773,21 @@
   "lat": 45.0959264,
   "lon": -93.5534846,
   "tz": "America/Chicago",
+  "jumuah": [
+   {
+    "start": "1:30 PM",
+    "start_min": 810
+   }
+  ],
+  "jumuah_source": "Entered by hand – announced by the organisers, Dec 8 2026",
   "events": [
    {
-    "title": "First Jumu'ah in Corcoran (time to be announced)",
-    "start": "2026-12-11"
+    "title": "First Jumu'ah in Corcoran, 1:30 PM",
+    "start": "2026-12-11 13:30"
    },
    {
-    "title": "Jumu'ah in Corcoran (time to be announced)",
-    "start": "2026-12-18"
+    "title": "Jumu'ah in Corcoran, 1:30 PM",
+    "start": "2026-12-18 13:30"
    }
   ],
   "live": false,
@@ -2674,7 +2681,7 @@
      "dhuhr": "12:30 PM",
      "asr": "2:30 PM",
      "maghrib": "4:42 PM",
-     "isha": "6:05 PM"
+     "isha": "6:10 PM"
     }
    }
   ],
@@ -2809,6 +2816,33 @@
     "name": "PrayersConnect",
     "label": "PrayersConnect page",
     "url": "https://prayersconnect.com/mosques/84080438"
+   }
+  ],
+  "events": [
+   {
+    "title": "Thursday Night Program",
+    "start": "2026-12-10 19:30:00",
+    "url": "https://mnjamaat.com/event/thursday-night-program-2023-03-02/2026-12-10/"
+   },
+   {
+    "title": "Salaat-ul-Jumaa (Friday Prayer)",
+    "start": "2026-12-11 13:20:00",
+    "url": "https://mnjamaat.com/event/salaat-ul-jumaa-friday-prayer-2023-03-17/2026-12-11/"
+   },
+   {
+    "title": "Thursday Night Program",
+    "start": "2026-12-17 19:30:00",
+    "url": "https://mnjamaat.com/event/thursday-night-program-2023-03-02/2026-12-17/"
+   },
+   {
+    "title": "Salaat-ul-Jumaa (Friday Prayer)",
+    "start": "2026-12-18 13:20:00",
+    "url": "https://mnjamaat.com/event/salaat-ul-jumaa-friday-prayer-2023-03-17/2026-12-18/"
+   },
+   {
+    "title": "Thursday Night Program",
+    "start": "2026-12-24 19:30:00",
+    "url": "https://mnjamaat.com/event/thursday-night-program-2023-03-02/2026-12-24/"
    }
   ],
   "live": false

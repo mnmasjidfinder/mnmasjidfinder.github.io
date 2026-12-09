@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T15:59-06:00",
- "osm": "cached",
+ "generated_at": "2026-12-08T21:31-06:00",
+ "osm": "live",
  "count": 97,
  "mosques": [
   {
@@ -6108,23 +6108,29 @@
    "lon": -93.5534846,
    "events": [
     {
-     "title": "First Jumu'ah in Corcoran (time to be announced)",
-     "start": "2026-12-11"
+     "title": "First Jumu'ah in Corcoran, 1:30 PM",
+     "start": "2026-12-11 13:30"
     },
     {
-     "title": "Jumu'ah in Corcoran (time to be announced)",
-     "start": "2026-12-18"
+     "title": "Jumu'ah in Corcoran, 1:30 PM",
+     "start": "2026-12-18 13:30"
     }
    ],
    "jumuah_only": true,
    "jumuah_info": "Held in the Heritage Park building. Booked for Dec 11 and Dec 18; then weekly, depending on the building's availability.",
    "starts": "2026-12-11",
    "from_usa": true,
+   "jumuah": [
+    {
+     "start": "1:30 PM",
+     "start_min": 810
+    }
+   ],
+   "jumuah_source": "Entered by hand – announced by the organisers, Dec 8 2026, via USA Masjid Finder",
    "region": "North Metro",
    "id": "corcoran-jumu-ah-heritage-park-corcoran",
    "sources": [],
    "errors": [],
-   "jumuah": [],
    "live": false
   },
   {
