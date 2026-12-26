@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:15-06:00",
+ "generated_at": "2026-12-26T10:27-06:00",
  "osm": "live",
  "count": 97,
  "mosques": [
@@ -26,18 +26,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:25 AM",
-      "sunrise": "7:56 AM",
-      "dhuhr": "12:18 PM",
-      "asr": "2:21 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:08 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -109,6 +97,18 @@
       "isha": "6:13 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:27 AM",
+      "sunrise": "7:57 AM",
+      "dhuhr": "12:21 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:44 PM",
+      "isha": "6:13 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -141,25 +141,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:26 AM",
-      "sunrise": "7:55 AM",
-      "dhuhr": "12:17 PM",
-      "asr": "2:21 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:09 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:27 PM",
-      "asr": "2:31 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:19 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -272,6 +253,25 @@
       "asr": "2:35 PM",
       "maghrib": "4:48 PM",
       "isha": "6:23 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:28 AM",
+      "sunrise": "7:57 AM",
+      "dhuhr": "12:20 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:44 PM",
+      "isha": "6:14 PM"
+     },
+     "iqamah": {
+      "fajr": "6:43 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:36 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:24 PM"
      }
     }
    ],
@@ -316,25 +316,6 @@
    ],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:27 AM",
-      "sunrise": "7:56 AM",
-      "dhuhr": "12:17 PM",
-      "asr": "2:21 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:09 PM"
-     },
-     "iqamah": {
-      "fajr": "6:47 AM",
-      "dhuhr": "12:27 PM",
-      "asr": "2:31 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:19 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -447,6 +428,25 @@
       "maghrib": "4:48 PM",
       "isha": "6:23 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:28 AM",
+      "sunrise": "7:57 AM",
+      "dhuhr": "12:20 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:44 PM",
+      "isha": "5:53 PM"
+     },
+     "iqamah": {
+      "fajr": "6:48 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:36 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:03 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -487,25 +487,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:26 AM",
-      "sunrise": "7:55 AM",
-      "dhuhr": "12:18 PM",
-      "asr": "2:22 PM",
-      "maghrib": "4:39 PM",
-      "isha": "6:09 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:28 PM",
-      "asr": "2:32 PM",
-      "maghrib": "4:44 PM",
-      "isha": "6:19 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -619,6 +600,25 @@
       "maghrib": "4:49 PM",
       "isha": "6:23 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:27 AM",
+      "sunrise": "7:57 AM",
+      "dhuhr": "12:20 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:44 PM",
+      "isha": "6:14 PM"
+     },
+     "iqamah": {
+      "fajr": "6:42 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:36 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:24 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -660,25 +660,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:28 AM",
-      "sunrise": "7:58 AM",
-      "dhuhr": "12:20 PM",
-      "asr": "2:26 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:13 PM"
-     },
-     "iqamah": {
-      "fajr": "6:58 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:36 PM",
-      "maghrib": "4:53 PM",
-      "isha": "6:23 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -790,6 +771,25 @@
       "asr": "2:40 PM",
       "maghrib": "4:58 PM",
       "isha": "6:27 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:30 AM",
+      "sunrise": "7:59 AM",
+      "dhuhr": "12:24 PM",
+      "asr": "2:31 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:18 PM"
+     },
+     "iqamah": {
+      "fajr": "7:00 AM",
+      "dhuhr": "12:34 PM",
+      "asr": "2:41 PM",
+      "maghrib": "4:59 PM",
+      "isha": "6:28 PM"
      }
     }
    ],
@@ -825,25 +825,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:28 AM",
-      "sunrise": "7:58 AM",
-      "dhuhr": "12:20 PM",
-      "asr": "2:26 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:13 PM"
-     },
-     "iqamah": {
-      "fajr": "6:48 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:36 PM",
-      "maghrib": "4:53 PM",
-      "isha": "6:23 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -955,6 +936,25 @@
       "asr": "2:40 PM",
       "maghrib": "4:58 PM",
       "isha": "6:27 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:30 AM",
+      "sunrise": "7:59 AM",
+      "dhuhr": "12:24 PM",
+      "asr": "2:31 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:18 PM"
+     },
+     "iqamah": {
+      "fajr": "6:50 AM",
+      "dhuhr": "12:34 PM",
+      "asr": "2:41 PM",
+      "maghrib": "4:59 PM",
+      "isha": "6:28 PM"
      }
     }
    ],
@@ -1002,25 +1002,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:31 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:16 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -1133,6 +1114,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:33 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -1173,25 +1173,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:51 AM",
-      "dhuhr": "12:43 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:46 PM",
-      "isha": "6:21 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -1303,6 +1284,25 @@
       "asr": "2:38 PM",
       "maghrib": "4:51 PM",
       "isha": "6:25 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:53 AM",
+      "dhuhr": "12:47 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:26 PM"
      }
     }
    ],
@@ -1338,25 +1338,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:36 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:21 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -1468,6 +1449,25 @@
       "asr": "2:38 PM",
       "maghrib": "4:51 PM",
       "isha": "6:25 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:38 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:26 PM"
      }
     }
    ],
@@ -1512,25 +1512,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:31 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:29 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:16 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -1543,10 +1524,10 @@
      },
      "iqamah": {
       "fajr": "6:31 AM",
-      "dhuhr": "12:30 PM",
+      "dhuhr": "12:45 PM",
       "asr": "2:30 PM",
       "maghrib": "4:47 PM",
-      "isha": "6:16 PM"
+      "isha": "6:45 PM"
      }
     },
     {
@@ -1562,10 +1543,10 @@
      },
      "iqamah": {
       "fajr": "6:32 AM",
-      "dhuhr": "12:30 PM",
+      "dhuhr": "12:45 PM",
       "asr": "2:30 PM",
       "maghrib": "4:48 PM",
-      "isha": "6:17 PM"
+      "isha": "6:45 PM"
      }
     },
     {
@@ -1581,10 +1562,10 @@
      },
      "iqamah": {
       "fajr": "6:32 AM",
-      "dhuhr": "12:30 PM",
+      "dhuhr": "12:45 PM",
       "asr": "2:31 PM",
       "maghrib": "4:49 PM",
-      "isha": "6:18 PM"
+      "isha": "6:45 PM"
      }
     },
     {
@@ -1600,10 +1581,10 @@
      },
      "iqamah": {
       "fajr": "6:32 AM",
-      "dhuhr": "12:30 PM",
+      "dhuhr": "12:45 PM",
       "asr": "2:32 PM",
       "maghrib": "4:50 PM",
-      "isha": "6:18 PM"
+      "isha": "6:45 PM"
      }
     },
     {
@@ -1619,10 +1600,10 @@
      },
      "iqamah": {
       "fajr": "6:32 AM",
-      "dhuhr": "12:30 PM",
+      "dhuhr": "12:45 PM",
       "asr": "2:33 PM",
       "maghrib": "4:50 PM",
-      "isha": "6:19 PM"
+      "isha": "6:45 PM"
      }
     },
     {
@@ -1638,10 +1619,29 @@
      },
      "iqamah": {
       "fajr": "6:33 AM",
-      "dhuhr": "12:30 PM",
+      "dhuhr": "12:45 PM",
       "asr": "2:33 PM",
       "maghrib": "4:51 PM",
-      "isha": "6:20 PM"
+      "isha": "6:45 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:33 AM",
+      "dhuhr": "12:45 PM",
+      "asr": "2:34 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:45 PM"
      }
     }
    ],
@@ -1684,25 +1684,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:24 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:34 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:39 PM",
-      "maghrib": "4:48 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -1816,6 +1797,25 @@
       "maghrib": "4:52 PM",
       "isha": "7:00 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:25 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:35 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:44 PM",
+      "maghrib": "4:53 PM",
+      "isha": "7:00 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -1848,18 +1848,6 @@
     "website: <urlopen error [Errno -5] No address associated with hostname>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -1931,6 +1919,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -1965,25 +1965,6 @@
     "website: <urlopen error [Errno -2] Name or service not known>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:33 PM",
-      "asr": "2:39 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:11 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -2097,6 +2078,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:15 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:43 AM",
+      "dhuhr": "12:37 PM",
+      "asr": "2:44 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:16 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -2134,18 +2134,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -2217,6 +2205,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -2250,25 +2250,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:03 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:18 PM"
-     },
-     "iqamah": {
-      "fajr": "6:18 AM",
-      "dhuhr": "12:18 PM",
-      "asr": "2:24 PM",
-      "maghrib": "4:42 PM",
-      "isha": "6:46 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -2382,6 +2363,25 @@
       "maghrib": "4:46 PM",
       "isha": "6:50 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:05 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:23 PM"
+     },
+     "iqamah": {
+      "fajr": "6:20 AM",
+      "dhuhr": "12:22 PM",
+      "asr": "2:29 PM",
+      "maghrib": "4:47 PM",
+      "isha": "6:51 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -2425,25 +2425,6 @@
     "website: <urlopen error [Errno 101] Network is unreachable>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:22 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:37 AM",
-      "dhuhr": "12:29 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:48 PM",
-      "isha": "6:12 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -2557,6 +2538,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:16 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:39 AM",
+      "dhuhr": "12:33 PM",
+      "asr": "2:35 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:17 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -2596,25 +2596,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "22, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:36 AM",
-      "dhuhr": "12:28 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:21 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "23, 1448 Rajab",
@@ -2728,6 +2709,25 @@
       "maghrib": "4:48 PM",
       "isha": "6:25 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "29, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:38 AM",
+      "dhuhr": "12:32 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:48 PM",
+      "isha": "6:26 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -2768,25 +2768,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:36 AM",
-      "dhuhr": "12:28 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:16 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -2900,6 +2881,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:38 AM",
+      "dhuhr": "12:32 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -2933,25 +2933,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:20 AM",
-      "dhuhr": "12:55 PM",
-      "asr": "3:50 PM",
-      "maghrib": "4:39 PM",
-      "isha": "7:29 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -3065,6 +3046,25 @@
       "maghrib": "4:43 PM",
       "isha": "7:29 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:20 AM",
+      "dhuhr": "12:55 PM",
+      "asr": "3:50 PM",
+      "maghrib": "4:44 PM",
+      "isha": "7:29 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -3103,18 +3103,6 @@
     "website: <urlopen error [Errno -3] Temporary failure in name resolution>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -3186,6 +3174,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -3211,25 +3211,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:36 AM",
-      "dhuhr": "1:30 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:09 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -3343,6 +3324,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:13 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:38 AM",
+      "dhuhr": "1:30 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:14 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -3399,25 +3399,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:35 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:45 PM",
-      "isha": "6:15 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -3531,6 +3512,25 @@
       "maghrib": "4:45 PM",
       "isha": "6:15 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:35 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:30 PM",
+      "maghrib": "4:45 PM",
+      "isha": "6:15 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -3561,18 +3561,6 @@
     "website: HTTP Error 500: Internal Server Error"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -3644,6 +3632,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -3676,25 +3676,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:31 AM",
-      "dhuhr": "12:28 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:42 PM",
-      "isha": "6:21 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -3808,6 +3789,25 @@
       "maghrib": "4:46 PM",
       "isha": "6:25 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:33 AM",
+      "dhuhr": "12:32 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:47 PM",
+      "isha": "6:26 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -3854,25 +3854,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:31 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:29 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:16 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -3986,6 +3967,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:33 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:34 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -4033,25 +4033,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:36 AM",
-      "dhuhr": "12:28 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:16 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -4165,6 +4146,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:38 AM",
+      "dhuhr": "12:32 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -4208,18 +4208,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -4291,6 +4279,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -4323,25 +4323,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:23 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:38 AM",
-      "dhuhr": "12:44 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:48 PM",
-      "isha": "6:17 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -4455,6 +4436,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:21 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:39 AM",
+      "dhuhr": "12:48 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:22 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -4495,25 +4495,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:26 AM",
-      "dhuhr": "1:30 PM",
-      "asr": "2:24 PM",
-      "maghrib": "4:42 PM",
-      "isha": "6:11 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -4627,6 +4608,25 @@
       "maghrib": "4:46 PM",
       "isha": "6:15 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:28 AM",
+      "dhuhr": "1:30 PM",
+      "asr": "2:29 PM",
+      "maghrib": "4:47 PM",
+      "isha": "6:16 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -4675,25 +4675,6 @@
     "website: <urlopen error [Errno 101] Network is unreachable>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "15, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:11 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "16, 1448 Rajab",
@@ -4807,6 +4788,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:15 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "22, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:42 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:16 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -4855,25 +4855,6 @@
     "website: <urlopen error [Errno -3] Temporary failure in name resolution>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:28 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:44 PM",
-      "isha": "6:16 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -4987,6 +4968,25 @@
       "maghrib": "4:48 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:43 AM",
+      "dhuhr": "12:32 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -5026,25 +5026,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:36 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:46 PM",
-      "isha": "6:15 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -5158,6 +5139,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:37 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -5247,25 +5247,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:18 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:45 PM",
-      "maghrib": "4:47 PM",
-      "isha": "7:15 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -5378,6 +5359,25 @@
       "maghrib": "4:51 PM",
       "isha": "7:15 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:23 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:45 PM",
+      "maghrib": "4:52 PM",
+      "isha": "7:15 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -5424,25 +5424,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:46 PM",
-      "isha": "6:30 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -5554,6 +5535,25 @@
       "dhuhr": "12:30 PM",
       "asr": "2:30 PM",
       "maghrib": "4:51 PM",
+      "isha": "6:30 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:30 PM",
+      "maghrib": "4:52 PM",
       "isha": "6:30 PM"
      }
     }
@@ -5605,25 +5605,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:18 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:40 AM",
-      "dhuhr": "1:00 PM",
-      "asr": "3:00 PM",
-      "maghrib": "4:42 PM",
-      "isha": "7:00 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -5734,6 +5715,25 @@
       "dhuhr": "1:00 PM",
       "asr": "3:00 PM",
       "maghrib": "4:46 PM",
+      "isha": "7:00 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:23 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:40 AM",
+      "dhuhr": "1:00 PM",
+      "asr": "3:00 PM",
+      "maghrib": "4:47 PM",
       "isha": "7:00 PM"
      }
     }
@@ -5783,25 +5783,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:41 PM",
-      "isha": "7:00 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -5912,6 +5893,25 @@
       "dhuhr": "12:30 PM",
       "asr": "2:30 PM",
       "maghrib": "4:46 PM",
+      "isha": "7:00 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:30 PM",
+      "maghrib": "4:47 PM",
       "isha": "7:00 PM"
      }
     }
@@ -5949,25 +5949,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "1:00 PM",
-      "asr": "3:00 PM",
-      "maghrib": "4:41 PM",
-      "isha": "7:00 PM"
-     }
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
      "adhan": {
@@ -6078,6 +6059,25 @@
       "dhuhr": "1:00 PM",
       "asr": "3:00 PM",
       "maghrib": "4:46 PM",
+      "isha": "7:00 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "1:00 PM",
+      "asr": "3:00 PM",
+      "maghrib": "4:47 PM",
       "isha": "7:00 PM"
      }
     }
@@ -6152,25 +6152,6 @@
    "errors": [],
    "mohid_url": "https://us.mohid.co/mn/minneapolis/dacoe",
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "15, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:03 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:53 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "1:20 PM",
-      "asr": "3:15 PM",
-      "maghrib": "4:41 PM",
-      "isha": "7:30 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "16, 1448 Rajab",
@@ -6284,6 +6265,25 @@
       "maghrib": "4:46 PM",
       "isha": "7:30 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "22, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:05 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:58 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "1:20 PM",
+      "asr": "3:15 PM",
+      "maghrib": "4:47 PM",
+      "isha": "7:30 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -6317,25 +6317,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:23 AM",
-      "sunrise": "7:52 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:42 PM",
-      "isha": "6:12 PM"
-     },
-     "iqamah": {
-      "fajr": "6:40 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:22 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -6449,6 +6430,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:26 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:54 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:47 PM",
+      "isha": "6:17 PM"
+     },
+     "iqamah": {
+      "fajr": "6:40 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:30 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:27 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -6494,18 +6494,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
       "fajr": "6:22 AM",
@@ -6574,6 +6562,18 @@
       "asr": "2:23 PM",
       "maghrib": "4:41 PM",
       "isha": "6:10 PM"
+     },
+     "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
      },
      "iqamah": {}
     }
@@ -6595,18 +6595,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {}
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
       "fajr": "6:21 AM",
@@ -6675,6 +6663,18 @@
       "asr": "2:23 PM",
       "maghrib": "4:41 PM",
       "isha": "6:10 PM"
+     },
+     "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
      },
      "iqamah": {}
     }
@@ -6716,18 +6716,6 @@
    ],
    "events_wp": "http://www.mnjamaat.com",
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:22 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -6799,6 +6787,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -6820,18 +6820,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -6903,6 +6891,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -6936,25 +6936,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:22 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:21 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:45 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:45 PM",
-      "maghrib": "4:48 PM",
-      "isha": "7:30 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -7068,6 +7049,25 @@
       "maghrib": "4:53 PM",
       "isha": "7:30 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:45 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:45 PM",
+      "maghrib": "4:53 PM",
+      "isha": "7:30 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -7114,25 +7114,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "1:00 PM",
-      "asr": "2:26 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:30 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -7246,6 +7227,25 @@
       "maghrib": "4:48 PM",
       "isha": "6:30 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "1:00 PM",
+      "asr": "2:31 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:30 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -7292,25 +7292,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "17, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "12:34 PM",
-      "asr": "2:39 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:30 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "18, 1448 Rajab",
@@ -7424,6 +7405,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:30 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "24, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "12:37 PM",
+      "asr": "2:44 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:30 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -7465,18 +7465,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -7548,6 +7536,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -7573,25 +7573,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:04 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:55 PM",
-      "maghrib": "4:39 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "3:15 PM",
-      "maghrib": "4:44 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -7705,6 +7686,25 @@
       "maghrib": "4:48 PM",
       "isha": "7:00 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:05 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:58 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "3:15 PM",
+      "maghrib": "4:47 PM",
+      "isha": "7:00 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -7746,25 +7746,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:41 AM",
-      "sunrise": "8:17 AM",
-      "dhuhr": "12:28 PM",
-      "asr": "2:23 PM",
-      "maghrib": "4:40 PM",
-      "isha": "6:15 PM"
-     },
-     "iqamah": {
-      "fajr": "7:01 AM",
-      "dhuhr": "12:48 PM",
-      "asr": "2:43 PM",
-      "maghrib": "4:50 PM",
-      "isha": "6:35 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -7878,6 +7859,25 @@
       "maghrib": "4:55 PM",
       "isha": "6:40 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:43 AM",
+      "sunrise": "8:18 AM",
+      "dhuhr": "12:32 PM",
+      "asr": "2:28 PM",
+      "maghrib": "4:46 PM",
+      "isha": "6:20 PM"
+     },
+     "iqamah": {
+      "fajr": "7:03 AM",
+      "dhuhr": "12:52 PM",
+      "asr": "2:48 PM",
+      "maghrib": "4:56 PM",
+      "isha": "6:40 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -7918,25 +7918,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "17, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:41 AM",
-      "sunrise": "8:17 AM",
-      "dhuhr": "12:28 PM",
-      "asr": "2:23 PM",
-      "maghrib": "4:40 PM",
-      "isha": "6:15 PM"
-     },
-     "iqamah": {
-      "fajr": "7:11 AM",
-      "dhuhr": "12:38 PM",
-      "asr": "2:33 PM",
-      "maghrib": "4:45 PM",
-      "isha": "6:16 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "18, 1448 Rajab",
@@ -8050,6 +8031,25 @@
       "maghrib": "4:50 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "24, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:43 AM",
+      "sunrise": "8:18 AM",
+      "dhuhr": "12:32 PM",
+      "asr": "2:28 PM",
+      "maghrib": "4:46 PM",
+      "isha": "6:20 PM"
+     },
+     "iqamah": {
+      "fajr": "7:13 AM",
+      "dhuhr": "12:42 PM",
+      "asr": "2:38 PM",
+      "maghrib": "4:51 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -8093,18 +8093,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:52 AM",
-      "dhuhr": "12:10 PM",
-      "asr": "2:08 PM",
-      "maghrib": "4:25 PM",
-      "isha": "5:57 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -8176,6 +8164,18 @@
       "isha": "6:02 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:21 AM",
+      "sunrise": "7:54 AM",
+      "dhuhr": "12:13 PM",
+      "asr": "2:13 PM",
+      "maghrib": "4:30 PM",
+      "isha": "6:03 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -8207,25 +8207,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:38 AM",
-      "sunrise": "8:11 AM",
-      "dhuhr": "12:27 PM",
-      "asr": "2:26 PM",
-      "maghrib": "4:43 PM",
-      "isha": "5:36 PM"
-     },
-     "iqamah": {
-      "fajr": "6:55 AM",
-      "dhuhr": "12:40 PM",
-      "asr": "2:45 PM",
-      "maghrib": "4:53 PM",
-      "isha": "6:30 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -8339,6 +8320,25 @@
       "maghrib": "4:58 PM",
       "isha": "6:30 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:40 AM",
+      "sunrise": "8:12 AM",
+      "dhuhr": "12:31 PM",
+      "asr": "2:31 PM",
+      "maghrib": "4:49 PM",
+      "isha": "5:41 PM"
+     },
+     "iqamah": {
+      "fajr": "6:55 AM",
+      "dhuhr": "12:40 PM",
+      "asr": "2:45 PM",
+      "maghrib": "4:59 PM",
+      "isha": "6:30 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -8379,25 +8379,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "1:30 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:48 PM",
-      "isha": "6:17 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -8511,6 +8492,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:22 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:32 AM",
+      "dhuhr": "1:30 PM",
+      "asr": "2:35 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:22 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -8557,25 +8557,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "15, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:57 PM",
-      "maghrib": "4:40 PM",
-      "isha": "6:08 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:45 PM",
-      "asr": "3:15 PM",
-      "maghrib": "4:45 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "16, 1448 Rajab",
@@ -8689,6 +8670,25 @@
       "maghrib": "4:48 PM",
       "isha": "7:00 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "22, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:49 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "3:00 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:45 AM",
+      "dhuhr": "12:35 PM",
+      "asr": "3:15 PM",
+      "maghrib": "4:48 PM",
+      "isha": "7:00 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -8719,18 +8719,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:21 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -8802,6 +8790,18 @@
       "isha": "6:11 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:44 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -8842,25 +8842,6 @@
     "events: HTTP Error 500: Internal Server Error"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "1:00 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:06 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -8974,6 +8955,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:10 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:45 AM",
+      "dhuhr": "1:00 PM",
+      "asr": "3:00 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:11 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -9020,25 +9020,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:35 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:35 PM",
-      "maghrib": "4:48 PM",
-      "isha": "6:16 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -9152,6 +9133,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:37 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:40 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -9191,19 +9191,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:30 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:23 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:16 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -9281,6 +9268,19 @@
       "isha": "6:20 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:32 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:26 PM",
+      "asr": "2:35 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:21 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -9309,25 +9309,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:50 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "3:00 PM",
-      "maghrib": "4:43 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -9441,6 +9422,25 @@
       "maghrib": "4:47 PM",
       "isha": "7:00 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:52 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "3:00 PM",
+      "maghrib": "4:47 PM",
+      "isha": "7:00 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -9489,25 +9489,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:35 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:16 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -9621,6 +9602,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:37 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:30 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -9677,18 +9677,6 @@
    "errors": [],
    "jumuah_source": "Entered by hand – from the masjid's timetable on as-sahabah.org",
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -9760,6 +9748,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -9784,25 +9784,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:40 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:35 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:09 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -9916,6 +9897,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:13 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:42 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:40 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:14 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -9958,25 +9958,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:21 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:31 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:41 PM",
-      "maghrib": "4:48 PM",
-      "isha": "7:30 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -10090,6 +10071,25 @@
       "maghrib": "4:53 PM",
       "isha": "7:30 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:44 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:33 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:46 PM",
+      "maghrib": "4:54 PM",
+      "isha": "7:30 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -10137,25 +10137,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:48 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:45 AM",
-      "dhuhr": "1:00 PM",
-      "asr": "2:35 PM",
-      "maghrib": "4:42 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -10269,6 +10250,25 @@
       "maghrib": "4:47 PM",
       "isha": "7:00 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:47 AM",
+      "dhuhr": "1:00 PM",
+      "asr": "2:40 PM",
+      "maghrib": "4:48 PM",
+      "isha": "7:00 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -10318,25 +10318,6 @@
     "website: <urlopen error [Errno 104] Connection reset by peer>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:40 AM",
-      "dhuhr": "12:23 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:48 PM",
-      "isha": "6:11 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -10450,6 +10431,25 @@
       "maghrib": "4:53 PM",
       "isha": "6:15 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:44 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:40 AM",
+      "dhuhr": "12:27 PM",
+      "asr": "2:35 PM",
+      "maghrib": "4:54 PM",
+      "isha": "6:16 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -10496,25 +10496,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:47 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:22 PM",
-      "maghrib": "4:40 PM",
-      "isha": "6:08 PM"
-     },
-     "iqamah": {
-      "fajr": "6:36 AM",
-      "dhuhr": "12:29 PM",
-      "asr": "2:37 PM",
-      "maghrib": "4:45 PM",
-      "isha": "6:13 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -10628,6 +10609,25 @@
       "maghrib": "4:50 PM",
       "isha": "6:17 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:49 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:27 PM",
+      "maghrib": "4:46 PM",
+      "isha": "6:13 PM"
+     },
+     "iqamah": {
+      "fajr": "6:37 AM",
+      "dhuhr": "12:33 PM",
+      "asr": "2:42 PM",
+      "maghrib": "4:51 PM",
+      "isha": "6:18 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -10664,18 +10664,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:22 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:17 PM",
-      "asr": "2:25 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:10 PM"
-     },
-     "iqamah": {}
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
       "fajr": "6:23 AM",
@@ -10744,6 +10732,18 @@
       "asr": "2:29 PM",
       "maghrib": "4:47 PM",
       "isha": "6:14 PM"
+     },
+     "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:21 PM",
+      "asr": "2:30 PM",
+      "maghrib": "4:48 PM",
+      "isha": "6:15 PM"
      },
      "iqamah": {}
     }
@@ -10767,18 +10767,6 @@
    "errors": [],
    "days": [
     {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:22 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:17 PM",
-      "asr": "2:25 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:10 PM"
-     },
-     "iqamah": {}
-    },
-    {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
       "fajr": "6:23 AM",
@@ -10847,6 +10835,18 @@
       "asr": "2:29 PM",
       "maghrib": "4:47 PM",
       "isha": "6:14 PM"
+     },
+     "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:21 PM",
+      "asr": "2:30 PM",
+      "maghrib": "4:48 PM",
+      "isha": "6:15 PM"
      },
      "iqamah": {}
     }
@@ -10883,25 +10883,6 @@
    "errors": [],
    "mohid_url": "https://us.mohid.co/mn/rochester1/maas",
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:16 AM",
-      "sunrise": "7:43 AM",
-      "dhuhr": "12:10 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:04 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:39 PM",
-      "maghrib": "4:44 PM",
-      "isha": "6:24 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -11015,6 +10996,25 @@
       "maghrib": "4:49 PM",
       "isha": "6:29 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:18 AM",
+      "sunrise": "7:45 AM",
+      "dhuhr": "12:13 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:09 PM"
+     },
+     "iqamah": {
+      "fajr": "6:43 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:44 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:29 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -11061,25 +11061,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:16 AM",
-      "sunrise": "7:43 AM",
-      "dhuhr": "12:10 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:04 PM"
-     },
-     "iqamah": {
-      "fajr": "6:31 AM",
-      "dhuhr": "12:41 PM",
-      "asr": "2:40 PM",
-      "maghrib": "4:48 PM",
-      "isha": "6:14 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -11193,6 +11174,25 @@
       "maghrib": "4:53 PM",
       "isha": "6:19 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:18 AM",
+      "sunrise": "7:45 AM",
+      "dhuhr": "12:13 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:09 PM"
+     },
+     "iqamah": {
+      "fajr": "6:33 AM",
+      "dhuhr": "12:44 PM",
+      "asr": "2:45 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:19 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -11226,25 +11226,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:16 AM",
-      "sunrise": "7:43 AM",
-      "dhuhr": "12:10 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:04 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "1:30 PM",
-      "asr": "2:39 PM",
-      "maghrib": "4:47 PM",
-      "isha": "6:14 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -11358,6 +11339,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:19 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:18 AM",
+      "sunrise": "7:45 AM",
+      "dhuhr": "12:13 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:09 PM"
+     },
+     "iqamah": {
+      "fajr": "6:43 AM",
+      "dhuhr": "1:30 PM",
+      "asr": "2:45 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:19 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -11391,25 +11391,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:16 AM",
-      "sunrise": "7:43 AM",
-      "dhuhr": "12:10 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:04 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:29 PM",
-      "maghrib": "4:42 PM",
-      "isha": "6:09 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -11523,6 +11504,25 @@
       "maghrib": "4:46 PM",
       "isha": "6:13 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:18 AM",
+      "sunrise": "7:45 AM",
+      "dhuhr": "12:13 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:09 PM"
+     },
+     "iqamah": {
+      "fajr": "6:43 AM",
+      "dhuhr": "12:33 PM",
+      "asr": "2:34 PM",
+      "maghrib": "4:47 PM",
+      "isha": "6:14 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -11559,18 +11559,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:19 AM",
-      "sunrise": "7:46 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:22 PM",
-      "maghrib": "4:40 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -11642,6 +11630,18 @@
       "isha": "6:11 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:21 AM",
+      "sunrise": "7:48 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:27 PM",
+      "maghrib": "4:45 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -11672,18 +11672,6 @@
    "errors": [],
    "events_wp": "http://www.rmccmn.org",
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:16 AM",
-      "sunrise": "7:43 AM",
-      "dhuhr": "12:11 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:37 PM",
-      "isha": "6:04 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -11755,6 +11743,18 @@
       "isha": "6:09 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:18 AM",
+      "sunrise": "7:45 AM",
+      "dhuhr": "12:15 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:09 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -11785,18 +11785,6 @@
     "website: HTTP Error 403: Forbidden"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:22 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:17 PM",
-      "asr": "2:25 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:10 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -11868,6 +11856,18 @@
       "isha": "6:14 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:21 PM",
+      "asr": "2:30 PM",
+      "maghrib": "4:48 PM",
+      "isha": "6:15 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -11900,25 +11900,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:23 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:12 PM",
-      "asr": "2:18 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:33 AM",
-      "dhuhr": "12:27 PM",
-      "asr": "2:33 PM",
-      "maghrib": "4:46 PM",
-      "isha": "6:17 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -12032,6 +12013,25 @@
       "maghrib": "4:50 PM",
       "isha": "6:21 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:25 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:23 PM",
+      "maghrib": "4:41 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:35 AM",
+      "dhuhr": "12:31 PM",
+      "asr": "2:38 PM",
+      "maghrib": "4:51 PM",
+      "isha": "6:22 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -12074,25 +12074,6 @@
     "website: HTTP Error 522: <none>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:12 PM",
-      "asr": "2:18 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:35 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:28 PM",
-      "maghrib": "4:46 PM",
-      "isha": "6:15 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -12206,6 +12187,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:19 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:41 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:37 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:34 PM",
+      "maghrib": "4:51 PM",
+      "isha": "6:20 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -12250,25 +12250,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:19 AM",
-      "sunrise": "7:48 AM",
-      "dhuhr": "12:12 PM",
-      "asr": "2:23 PM",
-      "maghrib": "4:35 PM",
-      "isha": "6:04 PM"
-     },
-     "iqamah": {
-      "fajr": "6:49 AM",
-      "dhuhr": "1:00 PM",
-      "asr": "2:33 PM",
-      "maghrib": "4:40 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -12382,6 +12363,25 @@
       "maghrib": "4:45 PM",
       "isha": "7:00 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:21 AM",
+      "sunrise": "7:49 AM",
+      "dhuhr": "12:15 PM",
+      "asr": "2:28 PM",
+      "maghrib": "4:41 PM",
+      "isha": "6:09 PM"
+     },
+     "iqamah": {
+      "fajr": "6:51 AM",
+      "dhuhr": "1:00 PM",
+      "asr": "2:38 PM",
+      "maghrib": "4:46 PM",
+      "isha": "7:00 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -12421,25 +12421,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "12:23 PM",
-      "asr": "2:29 PM",
-      "maghrib": "4:41 PM",
-      "isha": "6:15 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -12553,6 +12534,25 @@
       "maghrib": "4:46 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:32 AM",
+      "dhuhr": "12:26 PM",
+      "asr": "2:34 PM",
+      "maghrib": "4:47 PM",
+      "isha": "6:20 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -12596,25 +12596,6 @@
     "website: <urlopen error [Errno 104] Connection reset by peer>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "18, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:12 PM",
-      "asr": "2:18 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:25 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:28 PM",
-      "maghrib": "4:41 PM",
-      "isha": "6:15 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "19, 1448 Rajab",
@@ -12728,6 +12709,25 @@
       "maghrib": "4:45 PM",
       "isha": "6:19 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "25, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:23 PM",
+      "maghrib": "4:41 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:27 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:33 PM",
+      "maghrib": "4:46 PM",
+      "isha": "6:20 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -12768,25 +12768,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:35 AM",
-      "dhuhr": "12:29 PM",
-      "asr": "2:34 PM",
-      "maghrib": "4:43 PM",
-      "isha": "6:10 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -12900,6 +12881,25 @@
       "maghrib": "4:48 PM",
       "isha": "6:15 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:37 AM",
+      "dhuhr": "12:32 PM",
+      "asr": "2:39 PM",
+      "maghrib": "4:49 PM",
+      "isha": "6:15 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -12946,25 +12946,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "15, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:39 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:12 PM",
-      "asr": "2:18 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:54 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:28 PM",
-      "maghrib": "4:46 PM",
-      "isha": "6:45 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "16, 1448 Rajab",
@@ -13078,6 +13059,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:45 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "22, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:41 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:56 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:34 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:45 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -13120,25 +13120,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:50 AM",
-      "dhuhr": "1:00 PM",
-      "asr": "3:00 PM",
-      "maghrib": "4:41 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -13252,6 +13233,25 @@
       "maghrib": "4:46 PM",
       "isha": "7:00 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:52 AM",
+      "dhuhr": "1:00 PM",
+      "asr": "3:00 PM",
+      "maghrib": "4:47 PM",
+      "isha": "7:00 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -13292,25 +13292,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:45 AM",
-      "dhuhr": "12:23 PM",
-      "asr": "2:29 PM",
-      "maghrib": "4:46 PM",
-      "isha": "6:15 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -13424,6 +13405,25 @@
       "maghrib": "4:51 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:47 AM",
+      "dhuhr": "12:26 PM",
+      "asr": "2:34 PM",
+      "maghrib": "4:52 PM",
+      "isha": "6:21 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -13467,18 +13467,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -13550,6 +13538,18 @@
       "isha": "6:09 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -13577,18 +13577,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -13660,6 +13648,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -13694,25 +13694,6 @@
     "website: HTTP Error 500: Internal Server Error"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:12 PM",
-      "asr": "2:18 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:33 PM",
-      "maghrib": "4:46 PM",
-      "isha": "6:15 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -13826,6 +13807,25 @@
       "maghrib": "4:50 PM",
       "isha": "6:19 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:21 AM",
+      "sunrise": "7:50 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:23 PM",
+      "maghrib": "4:41 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {
+      "fajr": "6:31 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:38 PM",
+      "maghrib": "4:51 PM",
+      "isha": "6:20 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -13866,25 +13866,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:13 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:41 AM",
-      "dhuhr": "12:23 PM",
-      "asr": "2:29 PM",
-      "maghrib": "4:41 PM",
-      "isha": "6:11 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -13998,6 +13979,25 @@
       "maghrib": "4:46 PM",
       "isha": "6:15 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:16 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:11 PM"
+     },
+     "iqamah": {
+      "fajr": "6:42 AM",
+      "dhuhr": "12:26 PM",
+      "asr": "2:34 PM",
+      "maghrib": "4:47 PM",
+      "isha": "6:16 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -14027,18 +14027,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:20 AM",
-      "sunrise": "7:49 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:19 PM",
-      "maghrib": "4:36 PM",
-      "isha": "6:05 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -14110,6 +14098,18 @@
       "isha": "6:10 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:22 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:24 PM",
+      "maghrib": "4:42 PM",
+      "isha": "6:10 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -14142,25 +14142,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:06 PM"
-     },
-     "iqamah": {
-      "fajr": "6:30 AM",
-      "dhuhr": "1:00 PM",
-      "asr": "3:00 PM",
-      "maghrib": "4:48 PM",
-      "isha": "6:45 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -14274,6 +14255,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:45 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:30 AM",
+      "dhuhr": "1:00 PM",
+      "asr": "3:00 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:45 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -14316,18 +14316,6 @@
    "sources": [],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {}
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "adhan": {
@@ -14399,6 +14387,18 @@
       "isha": "6:11 PM"
      },
      "iqamah": {}
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {}
     }
    ],
    "timing_source": "Calculated adhan (ISNA) – confirm iqamah with masjid",
@@ -14431,25 +14431,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:39 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:51 AM",
-      "dhuhr": "12:24 PM",
-      "asr": "2:30 PM",
-      "maghrib": "4:49 PM",
-      "isha": "6:12 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -14563,6 +14544,25 @@
       "maghrib": "4:53 PM",
       "isha": "6:16 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:44 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:53 AM",
+      "dhuhr": "12:27 PM",
+      "asr": "2:35 PM",
+      "maghrib": "4:54 PM",
+      "isha": "6:17 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -14612,25 +14612,6 @@
     "website: <urlopen error [Errno 104] Connection reset by peer>"
    ],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:21 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:14 PM",
-      "asr": "2:20 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:36 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "3:00 PM",
-      "maghrib": "4:48 PM",
-      "isha": "6:20 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -14744,6 +14725,25 @@
       "maghrib": "4:52 PM",
       "isha": "6:20 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:23 AM",
+      "sunrise": "7:51 AM",
+      "dhuhr": "12:17 PM",
+      "asr": "2:25 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:38 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "3:00 PM",
+      "maghrib": "4:53 PM",
+      "isha": "6:20 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -14787,25 +14787,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:22 AM",
-      "sunrise": "7:50 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:21 PM",
-      "maghrib": "4:38 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:45 AM",
-      "dhuhr": "12:30 PM",
-      "asr": "2:45 PM",
-      "maghrib": "4:48 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -14919,6 +14900,25 @@
       "maghrib": "4:53 PM",
       "isha": "7:00 PM"
      }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:43 PM",
+      "isha": "6:12 PM"
+     },
+     "iqamah": {
+      "fajr": "6:45 AM",
+      "dhuhr": "12:30 PM",
+      "asr": "2:45 PM",
+      "maghrib": "4:53 PM",
+      "isha": "7:00 PM"
+     }
     }
    ],
    "timing_source": "Masjidal (set by masjid)",
@@ -14967,25 +14967,6 @@
    ],
    "errors": [],
    "days": [
-    {
-     "date": "Friday, Dec 25, 2026",
-     "hijri": "16, 1448 Rajab",
-     "adhan": {
-      "fajr": "6:22 AM",
-      "sunrise": "7:51 AM",
-      "dhuhr": "12:15 PM",
-      "asr": "2:21 PM",
-      "maghrib": "4:39 PM",
-      "isha": "6:07 PM"
-     },
-     "iqamah": {
-      "fajr": "6:42 AM",
-      "dhuhr": "1:15 PM",
-      "asr": "2:36 PM",
-      "maghrib": "4:47 PM",
-      "isha": "7:00 PM"
-     }
-    },
     {
      "date": "Saturday, Dec 26, 2026",
      "hijri": "17, 1448 Rajab",
@@ -15097,6 +15078,25 @@
       "dhuhr": "1:15 PM",
       "asr": "2:41 PM",
       "maghrib": "4:51 PM",
+      "isha": "7:00 PM"
+     }
+    },
+    {
+     "date": "Friday, Jan 1, 2027",
+     "hijri": "23, 1448 Rajab",
+     "adhan": {
+      "fajr": "6:24 AM",
+      "sunrise": "7:52 AM",
+      "dhuhr": "12:18 PM",
+      "asr": "2:26 PM",
+      "maghrib": "4:44 PM",
+      "isha": "6:13 PM"
+     },
+     "iqamah": {
+      "fajr": "6:44 AM",
+      "dhuhr": "1:15 PM",
+      "asr": "2:41 PM",
+      "maghrib": "4:52 PM",
       "isha": "7:00 PM"
      }
     }
