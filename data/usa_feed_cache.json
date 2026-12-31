@@ -8,37 +8,7 @@
   "lat": 45.0242,
   "lon": -93.2093,
   "tz": "America/Chicago",
-  "masjidal_id": "0dYlJ7A6",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:37 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "abu-khadra-mosque-columbia-heights-mn",
@@ -102,40 +72,150 @@
   "lon": -93.2569517,
   "tz": "America/Chicago",
   "website": "https://abuubakar.org/",
-  "masjidal_id": "yLjOePAQ",
   "jumuah": [
    {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
     "start": "1:00 PM",
+    "iqamah": "1:30 PM",
     "start_min": 780
    }
   ],
-  "jumuah_source": "Masjidal (set by masjid)",
+  "jumuah_source": "My-Masjid (set by masjid)",
   "days": [
    {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
+    "date": "Thursday, Dec 31, 2026",
+    "hijri": "",
     "adhan": {
      "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
+     "sunrise": "7:47 AM",
      "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
+     "asr": "2:24 PM",
+     "maghrib": "4:45 PM",
+     "isha": "6:10 PM"
     },
     "iqamah": {
-     "fajr": "6:32 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:38 PM",
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "2:30 PM",
+     "maghrib": "4:55 PM",
+     "isha": "6:20 PM"
+    }
+   },
+   {
+    "date": "Friday, Jan 1, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:17 PM",
+     "asr": "2:25 PM",
+     "maghrib": "4:46 PM",
+     "isha": "6:11 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "4:56 PM",
+     "isha": "6:21 PM"
+    }
+   },
+   {
+    "date": "Saturday, Jan 2, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:17 PM",
+     "asr": "2:26 PM",
+     "maghrib": "4:47 PM",
+     "isha": "6:12 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "4:57 PM",
+     "isha": "6:22 PM"
+    }
+   },
+   {
+    "date": "Sunday, Jan 3, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:18 PM",
+     "asr": "2:27 PM",
+     "maghrib": "4:48 PM",
+     "isha": "6:13 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "4:58 PM",
+     "isha": "6:23 PM"
+    }
+   },
+   {
+    "date": "Monday, Jan 4, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:18 PM",
+     "asr": "2:28 PM",
+     "maghrib": "4:49 PM",
+     "isha": "6:14 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "4:59 PM",
+     "isha": "6:24 PM"
+    }
+   },
+   {
+    "date": "Tuesday, Jan 5, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:19 PM",
+     "asr": "2:29 PM",
+     "maghrib": "4:50 PM",
+     "isha": "6:15 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "5:00 PM",
+     "isha": "6:25 PM"
+    }
+   },
+   {
+    "date": "Wednesday, Jan 6, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:19 PM",
+     "asr": "2:30 PM",
      "maghrib": "4:51 PM",
-     "isha": "6:19 PM"
+     "isha": "6:16 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "5:01 PM",
+     "isha": "6:26 PM"
     }
    }
   ],
-  "timing_source": "Masjidal (set by masjid)",
+  "timing_source": "My-Masjid (set by masjid)",
   "timetables": [
    {
     "name": "My-Masjid",
@@ -159,36 +239,6 @@
   "lon": -93.2866,
   "tz": "America/Chicago",
   "phone": "5078388202",
-  "masjidal_id": "MA5XnzLr",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:49 AM",
-     "dhuhr": "12:17 PM",
-     "asr": "2:25 PM",
-     "maghrib": "4:44 PM",
-     "isha": "6:12 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:32 PM",
-     "asr": "2:40 PM",
-     "maghrib": "4:49 PM",
-     "isha": "6:17 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -196,7 +246,7 @@
     "url": "https://prayersconnect.com/mosques/84051749"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "al-hadi-association-lakeville-mn",
@@ -207,40 +257,6 @@
   "lat": 44.6919,
   "lon": -93.2878,
   "tz": "America/Chicago",
-  "masjidal_id": "Edoe3vL7",
-  "jumuah": [
-   {
-    "start": "12:45 PM",
-    "start_min": 765
-   },
-   {
-    "start": "1:45 PM",
-    "start_min": 825
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:11 PM"
-    },
-    "iqamah": {
-     "fajr": "6:32 AM",
-     "dhuhr": "1:30 PM",
-     "asr": "2:34 PM",
-     "maghrib": "4:52 PM",
-     "isha": "6:21 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -248,7 +264,7 @@
     "url": "https://prayersconnect.com/mosques/84056796"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "al-madina-association-rosemount-mn",
@@ -259,36 +275,6 @@
   "lat": 44.7530604,
   "lon": -93.1063462,
   "tz": "America/Chicago",
-  "masjidal_id": "0AWp0ydj",
-  "jumuah": [
-   {
-    "start": "1:45 PM",
-    "start_min": 825
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "20, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:21 AM",
-     "sunrise": "7:49 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:58 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:45 AM",
-     "dhuhr": "12:45 PM",
-     "asr": "3:15 PM",
-     "maghrib": "4:47 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -296,7 +282,7 @@
     "url": "https://prayersconnect.com/mosques/84095956"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "al-mahmoud-foundation-prior-lake-mn",
@@ -319,40 +305,6 @@
   "lon": -93.4051,
   "tz": "America/Chicago",
   "website": "https://alamaan.org",
-  "masjidal_id": "GAE974An",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:15 PM",
-    "start_min": 795
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "3:00 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:45 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -360,7 +312,7 @@
     "url": "https://prayersconnect.com/mosques/84093952"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "al-ansar-islamic-movement-of-minnesota-minneapolis-mn",
@@ -372,30 +324,7 @@
   "lon": -93.3218,
   "tz": "America/Chicago",
   "website": "http://www.aimom.org/",
-  "masjidal_id": "QKMqgGKB",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:53 AM",
-     "dhuhr": "12:46 PM",
-     "asr": "2:37 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:24 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "al-huda-islamic-center-east-grand-forks-east-grand-forks-mn",
@@ -407,36 +336,6 @@
   "lat": 47.9385391,
   "lon": -97.0209447,
   "tz": "America/Chicago",
-  "masjidal_id": "QKMWq9AB",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:43 AM",
-     "sunrise": "8:18 AM",
-     "dhuhr": "12:31 PM",
-     "asr": "2:27 PM",
-     "maghrib": "4:44 PM",
-     "isha": "6:19 PM"
-    },
-    "iqamah": {
-     "fajr": "7:03 AM",
-     "dhuhr": "12:51 PM",
-     "asr": "2:47 PM",
-     "maghrib": "4:54 PM",
-     "isha": "6:39 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -444,7 +343,7 @@
     "url": "https://prayersconnect.com/mosques/84018797"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "as-sunnah-islamic-center-st-paul-mn",
@@ -456,36 +355,6 @@
   "lon": -93.0133,
   "tz": "America/Chicago",
   "phone": "6518882628",
-  "masjidal_id": "rdRGaPKG",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:24 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:34 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:37 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:20 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -493,7 +362,7 @@
     "url": "https://prayersconnect.com/mosques/84035018"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "baitul-maqdis-masjid-blaine-mn",
@@ -504,41 +373,7 @@
   "lat": 45.156,
   "lon": -93.1703,
   "tz": "America/Chicago",
-  "masjidal_id": "VL4owpKx",
-  "jumuah": [
-   {
-    "start": "12:15 PM",
-    "start_min": 735
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:45 PM",
-     "maghrib": "4:50 PM",
-     "isha": "7:15 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "bilal-oromo-dawa-center-fridley-mn",
@@ -550,40 +385,6 @@
   "lon": -93.2647,
   "tz": "America/Chicago",
   "phone": "6128004393",
-  "masjidal_id": "YAD4ZJAN",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:30 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:30 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -591,7 +392,7 @@
     "url": "https://prayersconnect.com/mosques/84075169"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "blaine-masjid-mas-minnesota-blaine-mn",
@@ -604,44 +405,6 @@
   "lon": -93.2324867,
   "tz": "America/Chicago",
   "website": "https://masmn.org",
-  "masjidal_id": "xdNPqnLV",
-  "jumuah": [
-   {
-    "start": "11:15 AM",
-    "start_min": 675
-   },
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "12:45 PM",
-    "start_min": 765
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:40 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "3:00 PM",
-     "maghrib": "4:46 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -649,7 +412,7 @@
     "url": "https://prayersconnect.com/mosques/84082331"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "brooklyn-park-islamic-center-brooklyn-park-mn",
@@ -660,36 +423,6 @@
   "lat": 45.1246,
   "lon": -93.3068,
   "tz": "America/Chicago",
-  "masjidal_id": "XAlzz8Kb",
-  "jumuah": [
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:30 PM",
-     "maghrib": "4:45 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -697,7 +430,7 @@
     "url": "https://prayersconnect.com/mosques/84029264"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "central-minnesota-islamic-center-masjid-imaam-al-shaafi-i-st-cloud-mn",
@@ -728,41 +461,7 @@
   "lon": -93.2998,
   "tz": "America/Chicago",
   "website": "https://masmn.org",
-  "masjidal_id": "9L2MoNKZ",
-  "jumuah": [
-   {
-    "start": "12:30 PM",
-    "start_min": 750
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "3:00 PM",
-     "maghrib": "4:45 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "corcoran-jumu-ah-heritage-park-corcoran-mn",
@@ -815,44 +514,142 @@
   "tz": "America/Chicago",
   "phone": "+1-952-767-0677",
   "website": "https://daralfarooq.com/",
-  "masjidal_id": "wAa3N8K1",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "12:45 PM",
-    "start_min": 765
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
   "days": [
    {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
+    "date": "Thursday, Dec 31, 2026",
+    "hijri": "",
     "adhan": {
      "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
+     "sunrise": "7:47 AM",
      "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
+     "asr": "2:24 PM",
+     "maghrib": "4:45 PM",
+     "isha": "6:10 PM"
     },
     "iqamah": {
      "fajr": "6:30 AM",
      "dhuhr": "1:00 PM",
      "asr": "2:30 PM",
+     "maghrib": "4:55 PM",
+     "isha": "6:20 PM"
+    }
+   },
+   {
+    "date": "Friday, Jan 1, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:17 PM",
+     "asr": "2:25 PM",
+     "maghrib": "4:46 PM",
+     "isha": "6:11 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "4:56 PM",
+     "isha": "6:21 PM"
+    }
+   },
+   {
+    "date": "Saturday, Jan 2, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:17 PM",
+     "asr": "2:26 PM",
+     "maghrib": "4:47 PM",
+     "isha": "6:12 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "4:57 PM",
+     "isha": "6:22 PM"
+    }
+   },
+   {
+    "date": "Sunday, Jan 3, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:18 PM",
+     "asr": "2:27 PM",
+     "maghrib": "4:48 PM",
+     "isha": "6:13 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "4:58 PM",
+     "isha": "6:23 PM"
+    }
+   },
+   {
+    "date": "Monday, Jan 4, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:18 PM",
+     "asr": "2:28 PM",
+     "maghrib": "4:49 PM",
+     "isha": "6:14 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "4:59 PM",
+     "isha": "6:24 PM"
+    }
+   },
+   {
+    "date": "Tuesday, Jan 5, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:19 PM",
+     "asr": "2:29 PM",
+     "maghrib": "4:50 PM",
+     "isha": "6:15 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "5:00 PM",
+     "isha": "6:25 PM"
+    }
+   },
+   {
+    "date": "Wednesday, Jan 6, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:19 PM",
+     "asr": "2:30 PM",
      "maghrib": "4:51 PM",
-     "isha": "6:09 PM"
+     "isha": "6:16 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "5:01 PM",
+     "isha": "6:26 PM"
     }
    }
   ],
-  "timing_source": "Masjidal (set by masjid)",
+  "timing_source": "My-Masjid (set by masjid)",
   "timetables": [
    {
     "name": "My-Masjid",
@@ -875,36 +672,6 @@
   "lat": 44.9686,
   "lon": -93.2475,
   "tz": "America/Chicago",
-  "masjidal_id": "3AObN9Le",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:24 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -912,7 +679,7 @@
     "url": "https://prayersconnect.com/mosques/84096883"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "dar-al-qalam-islamic-center-minneapolis-mn",
@@ -925,36 +692,6 @@
   "tz": "America/Chicago",
   "phone": "6122268467",
   "website": "http://daralqalam.org/",
-  "masjidal_id": "QL0BDndZ",
-  "jumuah": [
-   {
-    "start": "1:10 PM",
-    "start_min": 790
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:32 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:33 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -962,7 +699,7 @@
     "url": "https://prayersconnect.com/mosques/84015457"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "dar-omar-al-farooq-minneapolis-mn",
@@ -976,36 +713,6 @@
   "tz": "America/Chicago",
   "phone": "6123311234",
   "website": "https://daromaralfarooq.org/",
-  "masjidal_id": "xdNPgJLV",
-  "jumuah": [
-   {
-    "start": "1:15 PM",
-    "start_min": 795
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:25 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:35 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:43 PM",
-     "maghrib": "4:51 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1013,7 +720,7 @@
     "url": "https://prayersconnect.com/mosques/84064796"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "dar-us-salam-burnsville-mn",
@@ -1025,40 +732,6 @@
   "lon": -93.2838,
   "tz": "America/Chicago",
   "website": "https://darusalam.org/",
-  "masjidal_id": "QL0BaWdZ",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:20 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1066,7 +739,7 @@
     "url": "https://prayersconnect.com/mosques/84021972"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "darul-arqam-center-of-excellence-blaine-mn",
@@ -1078,37 +751,35 @@
   "lon": -93.2363,
   "tz": "America/Chicago",
   "website": "https://darularqammn.com/",
-  "masjidal_id": "rdRyYvAG",
   "mohid_url": "https://us.mohid.co/mn/minneapolis/dacoe",
   "jumuah": [
    {
+    "iqamah": "2:00 PM",
     "start": "2:00 PM",
     "start_min": 840
    }
   ],
-  "jumuah_source": "Masjidal (set by masjid)",
+  "jumuah_source": "Mohid page",
   "days": [
    {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "20, 1448 Rajab",
+    "date": "Thursday, Dec 31, 2026",
     "adhan": {
      "fajr": "6:05 AM",
-     "sunrise": "7:52 AM",
      "dhuhr": "12:16 PM",
-     "asr": "2:57 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
+     "asr": "2:58 PM",
+     "maghrib": "4:41 PM",
+     "isha": "6:10 PM"
     },
     "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "1:20 PM",
-     "asr": "3:15 PM",
+     "fajr": "6:45 AM",
+     "dhuhr": "1:30 PM",
      "maghrib": "4:45 PM",
-     "isha": "7:30 PM"
+     "isha": "6:14 PM"
     }
    }
   ],
-  "timing_source": "Masjidal (set by masjid)",
+  "timing_source": "Mohid page",
+  "iqamah_note": "Some iqamah times aren't shown because they fall outside their prayer's time today. Call or check the website.",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1141,36 +812,6 @@
   "tz": "America/Chicago",
   "phone": "7635018770",
   "website": "https://www.darul-quba.org/",
-  "masjidal_id": "0Lbpaado",
-  "jumuah": [
-   {
-    "start": "1:50 PM",
-    "start_min": 830
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "12:36 PM",
-     "asr": "2:43 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:14 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1178,7 +819,7 @@
     "url": "https://prayersconnect.com/mosques/84080690"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "darul-uloom-islamic-center-st-paul-mn",
@@ -1191,36 +832,6 @@
   "tz": "America/Chicago",
   "phone": "612-800-2760",
   "website": "https://www.darululoomcenter.org/",
-  "masjidal_id": "8L7jzjK5",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:21 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:08 PM"
-    },
-    "iqamah": {
-     "fajr": "6:36 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:32 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:18 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1228,7 +839,7 @@
     "url": "https://prayersconnect.com/mosques/84059461"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "darusalam-islamic-center-otsego-mn",
@@ -1239,37 +850,7 @@
   "lat": 45.2737,
   "lon": -93.5909,
   "tz": "America/Chicago",
-  "masjidal_id": "nL121OAa",
-  "jumuah": [
-   {
-    "start": "12:30 PM",
-    "start_min": 750
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:24 AM",
-     "sunrise": "7:53 AM",
-     "dhuhr": "12:17 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:46 PM",
-     "isha": "6:15 PM"
-    },
-    "iqamah": {
-     "fajr": "6:50 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:30 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:25 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "eagan-islamic-center-eagan-mn",
@@ -1280,26 +861,7 @@
   "lat": 44.7888,
   "lon": -93.1999,
   "tz": "America/Chicago",
-  "masjidal_id": "DAgpnDd0",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:32 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:25 PM",
-     "asr": "2:33 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:19 PM"
-    },
-    "iqamah": {}
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "iqamah_note": "Iqamah not shown: the times this masjid lists online can't be right today (for example Asr after sunset), so they look out of date. Jumu'ah may be out of date too. Call or check the website.",
-  "iqamah_stale": true,
-  "live": true
+  "live": false
  },
  {
   "id": "east-grand-forks-islamic-center-east-grand-forks-mn",
@@ -1310,36 +872,6 @@
   "lat": 47.94,
   "lon": -97.0116,
   "tz": "America/Chicago",
-  "masjidal_id": "8L7kRjL5",
-  "jumuah": [
-   {
-    "start": "2:30 PM",
-    "start_min": 870
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "22, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:43 AM",
-     "sunrise": "8:18 AM",
-     "dhuhr": "12:31 PM",
-     "asr": "2:27 PM",
-     "maghrib": "4:44 PM",
-     "isha": "6:19 PM"
-    },
-    "iqamah": {
-     "fajr": "7:13 AM",
-     "dhuhr": "12:41 PM",
-     "asr": "2:37 PM",
-     "maghrib": "4:49 PM",
-     "isha": "6:20 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1347,7 +879,7 @@
     "url": "https://prayersconnect.com/mosques/84064293"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "eastern-twin-cities-islamic-center-etcic-afton-mn",
@@ -1360,41 +892,7 @@
   "tz": "America/Chicago",
   "phone": "(651) 200-3956",
   "website": "https://www.etcic.org",
-  "masjidal_id": "6adJqxAk",
   "mohid_url": "https://us.mohid.co/mn/saintpaul/iswem",
-  "jumuah": [
-   {
-    "start": "12:15 PM",
-    "start_min": 735
-   },
-   {
-    "start": "1:15 PM",
-    "start_min": 795
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:21 AM",
-     "sunrise": "7:49 AM",
-     "dhuhr": "12:14 PM",
-     "asr": "2:26 PM",
-     "maghrib": "4:39 PM",
-     "isha": "6:08 PM"
-    },
-    "iqamah": {
-     "fajr": "6:51 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "2:36 PM",
-     "maghrib": "4:44 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1434,36 +932,6 @@
   "lon": -94.1307,
   "tz": "America/Chicago",
   "phone": "6126369343",
-  "masjidal_id": "JAmzqGdR",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:28 AM",
-     "sunrise": "7:57 AM",
-     "dhuhr": "12:19 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:13 PM"
-    },
-    "iqamah": {
-     "fajr": "6:43 AM",
-     "dhuhr": "12:29 PM",
-     "asr": "2:34 PM",
-     "maghrib": "4:47 PM",
-     "isha": "6:23 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1471,7 +939,7 @@
     "url": "https://prayersconnect.com/mosques/84011036"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "imam-husain-islamic-center-brooklyn-center-mn",
@@ -1511,36 +979,6 @@
   "tz": "America/Chicago",
   "phone": "3202491944",
   "website": "https://iqramn.org/",
-  "masjidal_id": "JdGJnDAP",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:28 AM",
-     "sunrise": "7:57 AM",
-     "dhuhr": "12:19 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:13 PM"
-    },
-    "iqamah": {
-     "fajr": "6:48 AM",
-     "dhuhr": "12:29 PM",
-     "asr": "2:34 PM",
-     "maghrib": "4:47 PM",
-     "isha": "6:23 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1548,7 +986,7 @@
     "url": "https://prayersconnect.com/mosques/84064886"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "iqra-masjid-st-paul-mn",
@@ -1559,37 +997,7 @@
   "lat": 44.9262,
   "lon": -93.1286,
   "tz": "America/Chicago",
-  "masjidal_id": "XAllGzAb",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:32 AM",
-     "dhuhr": "12:25 PM",
-     "asr": "2:32 PM",
-     "maghrib": "4:45 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "irshad-islamic-center-eden-prairie-mn",
@@ -1600,40 +1008,6 @@
   "lat": 44.8869,
   "lon": -93.4559,
   "tz": "America/Chicago",
-  "masjidal_id": "RKx6o6AO",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:43 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:53 AM",
-     "dhuhr": "12:26 PM",
-     "asr": "2:34 PM",
-     "maghrib": "4:53 PM",
-     "isha": "6:15 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1641,7 +1015,7 @@
     "url": "https://prayersconnect.com/mosques/84053684"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "islamic-center-of-minnesota-fridley-mn",
@@ -1664,36 +1038,6 @@
   "lon": -94.2004,
   "tz": "America/Chicago",
   "phone": "6513477648",
-  "masjidal_id": "VKpeJbLP",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:27 AM",
-     "sunrise": "7:56 AM",
-     "dhuhr": "12:20 PM",
-     "asr": "2:25 PM",
-     "maghrib": "4:43 PM",
-     "isha": "6:13 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:35 PM",
-     "maghrib": "4:48 PM",
-     "isha": "6:23 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1701,7 +1045,7 @@
     "url": "https://prayersconnect.com/mosques/84089664"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "islamic-center-of-the-twin-ports-duluth-mn",
@@ -1760,36 +1104,6 @@
   "lat": 44.9985106,
   "lon": -93.2544874,
   "tz": "America/Chicago",
-  "masjidal_id": "OA8a62dp",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:05 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:21 PM"
-    },
-    "iqamah": {
-     "fajr": "6:20 AM",
-     "dhuhr": "12:21 PM",
-     "asr": "2:28 PM",
-     "maghrib": "4:45 PM",
-     "isha": "6:49 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1797,7 +1111,7 @@
     "url": "https://prayersconnect.com/mosques/84021534"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "islamic-cultural-community-center-masjid-al-huda-minneapolis-mn",
@@ -1811,40 +1125,6 @@
   "tz": "America/Chicago",
   "phone": "+1-612-782-3883",
   "website": "https://www.alhudacenter.org/",
-  "masjidal_id": "JAmzE9dR",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:17 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:38 AM",
-     "dhuhr": "12:32 PM",
-     "asr": "2:34 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:15 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1852,7 +1132,7 @@
     "url": "https://prayersconnect.com/mosques/84012177"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "islamic-institute-of-minnesota-eden-prairie-mosque-eden-prairie-mn",
@@ -1866,36 +1146,6 @@
   "tz": "America/Chicago",
   "phone": "9529466061",
   "website": "https://islamicinstituteofmn.com/eden_prairie.html",
-  "masjidal_id": "xdy0oXAX",
-  "jumuah": [
-   {
-    "start": "1:45 PM",
-    "start_min": 825
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:38 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "3:00 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:20 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -1903,7 +1153,7 @@
     "url": "https://prayersconnect.com/mosques/84017735"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "ja-afari-islamic-center-brooklyn-park-mn",
@@ -1926,37 +1176,7 @@
   "lon": -93.2818,
   "tz": "America/Chicago",
   "phone": "(612) 707-6508",
-  "masjidal_id": "DAgvOOL0",
-  "jumuah": [
-   {
-    "start": "12:30 PM",
-    "start_min": 750
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "27, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:31 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:47 PM",
-     "isha": "6:24 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "khalid-ibn-al-walid-minneapolis-mn",
@@ -1968,36 +1188,6 @@
   "lon": -93.2809,
   "tz": "America/Chicago",
   "phone": "7633285756",
-  "masjidal_id": "GA6abeLe",
-  "jumuah": [
-   {
-    "start": "1:15 PM",
-    "start_min": 795
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:31 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2005,7 +1195,7 @@
     "url": "https://prayersconnect.com/mosques/84070154"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "lakeville-masjid-mas-minnesota-lakeville-mn",
@@ -2018,41 +1208,7 @@
   "tz": "America/Chicago",
   "phone": "6517959982",
   "website": "https://masmn.org",
-  "masjidal_id": "wLVpRMdJ",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:52 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "3:00 PM",
-     "maghrib": "4:47 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "mankato-islamic-center-mankato-mn",
@@ -2076,40 +1232,6 @@
   "lon": -93.4026,
   "tz": "America/Chicago",
   "website": "https://masmn.org",
-  "masjidal_id": "JdGmjXLP",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:24 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:17 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:11 PM"
-    },
-    "iqamah": {
-     "fajr": "6:45 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:45 PM",
-     "maghrib": "4:52 PM",
-     "isha": "7:30 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2117,7 +1239,7 @@
     "url": "https://prayersconnect.com/mosques/84074434"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "maplewood-mosque-maplewood-mn",
@@ -2131,36 +1253,6 @@
   "tz": "America/Chicago",
   "phone": "+1-651-748-1688",
   "website": "https://islamicinstituteofmn.com/maplewood.html",
-  "masjidal_id": "zKzoJZLO",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "23, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:21 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:39 PM",
-     "isha": "6:08 PM"
-    },
-    "iqamah": {
-     "fajr": "6:26 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:32 PM",
-     "maghrib": "4:44 PM",
-     "isha": "6:18 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2168,7 +1260,7 @@
     "url": "https://prayersconnect.com/mosques/84025274"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-abubakr-al-seddiq-rochester-mn",
@@ -2181,41 +1273,28 @@
   "tz": "America/Chicago",
   "phone": "5074001342",
   "website": "https://rochestermosque.org/",
-  "masjidal_id": "VKpelOLP",
   "mohid_url": "https://us.mohid.co/mn/rochester1/maas",
   "jumuah": [
    {
+    "khutbah": "12:00 PM",
+    "iqamah": "12:15 PM",
     "start": "12:00 PM",
     "start_min": 720
    },
    {
-    "start": "1:10 PM",
-    "start_min": 790
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
+    "khutbah": "12:40 PM",
+    "iqamah": "1:00 PM",
+    "start": "12:40 PM",
+    "start_min": 760
+   },
    {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:17 AM",
-     "sunrise": "7:44 AM",
-     "dhuhr": "12:12 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:08 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:43 PM",
-     "maghrib": "4:48 PM",
-     "isha": "6:28 PM"
-    }
+    "khutbah": "1:30 PM",
+    "iqamah": "1:50 PM",
+    "start": "1:30 PM",
+    "start_min": 810
    }
   ],
-  "timing_source": "Masjidal (set by masjid)",
+  "jumuah_source": "Mohid page",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2236,36 +1315,6 @@
   "tz": "America/Chicago",
   "phone": "5072718877",
   "website": "https://www.masjidabuhuraira.org/",
-  "masjidal_id": "8K9qBEKp",
-  "jumuah": [
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:17 AM",
-     "sunrise": "7:45 AM",
-     "dhuhr": "12:13 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:08 PM"
-    },
-    "iqamah": {
-     "fajr": "6:32 AM",
-     "dhuhr": "12:44 PM",
-     "asr": "2:44 PM",
-     "maghrib": "4:52 PM",
-     "isha": "6:18 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2273,7 +1322,7 @@
     "url": "https://prayersconnect.com/mosques/84070954"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-furqaan-minneapolis-mn",
@@ -2284,40 +1333,6 @@
   "lat": 44.9806545,
   "lon": -93.3002897,
   "tz": "America/Chicago",
-  "masjidal_id": "PAPnDrKJ",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:32 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:33 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2325,7 +1340,7 @@
     "url": "https://prayersconnect.com/mosques/84059081"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-israa-fridley-mn",
@@ -2338,40 +1353,6 @@
   "tz": "America/Chicago",
   "phone": "6128886252",
   "website": "http://masjidalisraa.org",
-  "masjidal_id": "XAlRwNKb",
-  "jumuah": [
-   {
-    "start": "11:30 AM",
-    "start_min": 690
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "2:29 PM",
-     "maghrib": "4:47 PM",
-     "isha": "6:30 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2379,7 +1360,7 @@
     "url": "https://prayersconnect.com/mosques/84052139"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-akbar-minneapolis-mn",
@@ -2390,37 +1371,7 @@
   "lat": 44.948,
   "lon": -93.2166,
   "tz": "America/Chicago",
-  "masjidal_id": "nL128VAa",
-  "jumuah": [
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:20 AM",
-     "dhuhr": "12:55 PM",
-     "asr": "3:50 PM",
-     "maghrib": "4:42 PM",
-     "isha": "7:29 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-ansar-minneapolis-mn",
@@ -2451,36 +1402,6 @@
   "lat": 45.1245,
   "lon": -95.0596,
   "tz": "America/Chicago",
-  "masjidal_id": "wLVOPkAJ",
-  "jumuah": [
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:30 AM",
-     "sunrise": "7:59 AM",
-     "dhuhr": "12:23 PM",
-     "asr": "2:29 PM",
-     "maghrib": "4:47 PM",
-     "isha": "6:16 PM"
-    },
-    "iqamah": {
-     "fajr": "7:00 AM",
-     "dhuhr": "12:33 PM",
-     "asr": "2:39 PM",
-     "maghrib": "4:57 PM",
-     "isha": "6:26 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2488,7 +1409,7 @@
     "url": "https://prayersconnect.com/mosques/84012429"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-hikma-association-minneapolis-mn",
@@ -2501,41 +1422,7 @@
   "tz": "America/Chicago",
   "phone": "6125015472",
   "website": "https://alhikmaa.org",
-  "masjidal_id": "0LbpOXdo",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "12:30 PM",
-    "start_min": 750
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "1:30 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:12 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-ihsan-mn-st-paul-mn",
@@ -2547,40 +1434,6 @@
   "lon": -93.1409,
   "tz": "America/Chicago",
   "phone": "7632868180",
-  "masjidal_id": "EdoeO9L7",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:31 PM",
-     "asr": "2:37 PM",
-     "maghrib": "4:47 PM",
-     "isha": "6:14 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2588,7 +1441,7 @@
     "url": "https://prayersconnect.com/mosques/84060839"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-khair-rochester-mn",
@@ -2599,37 +1452,7 @@
   "lat": 44.0121,
   "lon": -92.4802,
   "tz": "America/Chicago",
-  "masjidal_id": "8K9O0nAp",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:17 AM",
-     "sunrise": "7:44 AM",
-     "dhuhr": "12:13 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:08 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "1:30 PM",
-     "asr": "2:43 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:18 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-rahman-mas-minnesota-bloomington-mn",
@@ -2642,40 +1465,6 @@
   "tz": "America/Chicago",
   "phone": "19528830044",
   "website": "https://masmn.org",
-  "masjidal_id": "jKZpzNAX",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:30 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2683,7 +1472,7 @@
     "url": "https://prayersconnect.com/mosques/84033964"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-al-wahyain-islamic-center-st-paul-mn",
@@ -2694,36 +1483,6 @@
   "lat": 44.9613,
   "lon": -93.0758,
   "tz": "America/Chicago",
-  "masjidal_id": "JAmznNdR",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "20, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:40 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:55 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:32 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:45 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2731,7 +1490,7 @@
     "url": "https://prayersconnect.com/mosques/84044167"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-an-nur-minneapolis-mn",
@@ -2744,36 +1503,14 @@
   "tz": "America/Chicago",
   "phone": "6125211749",
   "website": "https://www.masjidannur.org/",
-  "masjidal_id": "xdyqy0dX",
   "jumuah": [
    {
-    "start": "1:00 PM",
-    "start_min": 780
+    "khutbah": "12:30 PM",
+    "start": "12:30 PM",
+    "start_min": 750
    }
   ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:35 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:30 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:15 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
+  "jumuah_source": "Entered by hand – doors open 11:30 AM; per masjidannur.org/jumuah, checked Nov 2026",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2781,7 +1518,7 @@
     "url": "https://prayersconnect.com/mosques/84019251"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-anjuman-e-asghari-brooklyn-park-mn",
@@ -2819,40 +1556,6 @@
   "lat": 45.0903,
   "lon": -93.3542,
   "tz": "America/Chicago",
-  "masjidal_id": "QL0BObdZ",
-  "jumuah": [
-   {
-    "start": "12:30 PM",
-    "start_min": 750
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "22, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "12:36 PM",
-     "asr": "2:43 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:30 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2860,7 +1563,7 @@
     "url": "https://prayersconnect.com/mosques/84033424"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-as-sahabah-eagan-mn",
@@ -2905,40 +1608,6 @@
   "lon": -93.1683,
   "tz": "America/Chicago",
   "website": "https://masmn.org",
-  "masjidal_id": "VdwqVxLe",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:52 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "3:00 PM",
-     "maghrib": "4:45 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -2946,7 +1615,7 @@
     "url": "https://prayersconnect.com/mosques/84089286"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-da-wah-st-paul-mn",
@@ -2958,45 +1627,7 @@
   "lat": 44.9594667,
   "lon": -93.1779408,
   "tz": "America/Chicago",
-  "masjidal_id": "0AWpVWdj",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   },
-   {
-    "start": "1:45 PM",
-    "start_min": 825
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:47 AM",
-     "dhuhr": "12:25 PM",
-     "asr": "2:32 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-ibadur-rahman-brooklyn-park-mn",
@@ -3046,37 +1677,7 @@
   "lat": 44.0384,
   "lon": -92.4604,
   "tz": "America/Chicago",
-  "masjidal_id": "JAm7q2KR",
-  "jumuah": [
-   {
-    "start": "2:00 PM",
-    "start_min": 840
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:17 AM",
-     "sunrise": "7:44 AM",
-     "dhuhr": "12:12 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:08 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "12:32 PM",
-     "asr": "2:33 PM",
-     "maghrib": "4:46 PM",
-     "isha": "6:13 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-salahuddin-as-suffah-islamic-center-circle-pines-mn",
@@ -3089,37 +1690,7 @@
   "tz": "America/Chicago",
   "phone": "6124040085",
   "website": "https://as-suffahmn.org",
-  "masjidal_id": "0dYeyyd6",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:05 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:18 PM",
-     "asr": "2:59 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "3:15 PM",
-     "maghrib": "4:47 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "masjid-shaafici-cultural-center-minneapolis-mn",
@@ -3130,40 +1701,6 @@
   "lat": 44.9701,
   "lon": -93.2474,
   "tz": "America/Chicago",
-  "masjidal_id": "MA5qrzAr",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:32 AM",
-     "dhuhr": "12:31 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:45 PM",
-     "isha": "6:24 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3171,7 +1708,7 @@
     "url": "https://prayersconnect.com/mosques/84061619"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "mercy-center-masjid-alrahma-minneapolis-mn",
@@ -3183,36 +1720,6 @@
   "lat": 44.9540959,
   "lon": -93.2520817,
   "tz": "America/Chicago",
-  "masjidal_id": "Vdwgozde",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:37 AM",
-     "dhuhr": "12:31 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3220,7 +1727,7 @@
     "url": "https://prayersconnect.com/mosques/84012870"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "mfic-moorhead-fargo-islamic-center-moorhead-mn",
@@ -3231,36 +1738,6 @@
   "lat": 46.8619,
   "lon": -96.7452,
   "tz": "America/Chicago",
-  "masjidal_id": "MA5ZQwdr",
-  "jumuah": [
-   {
-    "start": "12:15 PM",
-    "start_min": 735
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:40 AM",
-     "sunrise": "8:12 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:30 PM",
-     "maghrib": "4:47 PM",
-     "isha": "5:40 PM"
-    },
-    "iqamah": {
-     "fajr": "6:55 AM",
-     "dhuhr": "12:40 PM",
-     "asr": "2:45 PM",
-     "maghrib": "4:57 PM",
-     "isha": "6:30 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3268,7 +1745,7 @@
     "url": "https://prayersconnect.com/mosques/84042158"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "minnesota-da-wah-institute-st-paul-mn",
@@ -3299,37 +1776,7 @@
   "lat": 44.7839,
   "lon": -93.2508,
   "tz": "America/Chicago",
-  "masjidal_id": "wLVOZDAJ",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:13 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "mn-muslims-community-center-brooklyn-park-mn",
@@ -3391,45 +1838,7 @@
   "lon": -93.473,
   "tz": "America/Chicago",
   "website": "https://www.nwiccmn.org",
-  "masjidal_id": "adJq5rAk",
   "mohid_url": false,
-  "jumuah": [
-   {
-    "start": "11:15 AM",
-    "start_min": 675
-   },
-   {
-    "start": "12:15 PM",
-    "start_min": 735
-   },
-   {
-    "start": "1:15 PM",
-    "start_min": 795
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:24 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:17 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:11 PM"
-    },
-    "iqamah": {
-     "fajr": "6:45 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:45 PM",
-     "maghrib": "4:52 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3437,7 +1846,7 @@
     "url": "https://prayersconnect.com/mosques/84094182"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "nurul-iman-masjid-institute-minneapolis-mn",
@@ -3476,40 +1885,6 @@
   "lon": -93.6016,
   "tz": "America/Chicago",
   "website": "https://masmn.org",
-  "masjidal_id": "zKz8DRAO",
-  "jumuah": [
-   {
-    "start": "12:30 PM",
-    "start_min": 750
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:52 AM",
-     "dhuhr": "12:17 PM",
-     "asr": "2:25 PM",
-     "maghrib": "4:43 PM",
-     "isha": "6:11 PM"
-    },
-    "iqamah": {
-     "fajr": "6:43 AM",
-     "dhuhr": "1:15 PM",
-     "asr": "2:40 PM",
-     "maghrib": "4:51 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3517,7 +1892,7 @@
     "url": "https://prayersconnect.com/mosques/84023863"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "ramadan-center-st-paul-mn",
@@ -3530,36 +1905,6 @@
   "tz": "America/Chicago",
   "phone": "612-636-2051",
   "website": "https://ramadancenter.org/",
-  "masjidal_id": "rdRGGbKG",
-  "jumuah": [
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:21 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:08 PM"
-    },
-    "iqamah": {
-     "fajr": "6:31 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:37 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:18 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3567,7 +1912,7 @@
     "url": "https://prayersconnect.com/mosques/84034955"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "rawdah-mosque-somali-cultural-institute-minneapolis-mn",
@@ -3580,36 +1925,6 @@
   "lon": -93.2365569,
   "tz": "America/Chicago",
   "phone": "6122504290",
-  "masjidal_id": "wAa3bnK1",
-  "jumuah": [
-   {
-    "start": "1:15 PM",
-    "start_min": 795
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:24 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:17 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:39 AM",
-     "dhuhr": "12:47 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:51 PM",
-     "isha": "6:20 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3617,7 +1932,7 @@
     "url": "https://prayersconnect.com/mosques/84060129"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "rochester-muslim-community-circle-rochester-mn",
@@ -3648,40 +1963,6 @@
   "lon": -93.2477,
   "tz": "America/Chicago",
   "website": "https://salamcommunitymn.org/",
-  "masjidal_id": "GA66N6Ae",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:27 AM",
-     "dhuhr": "1:30 PM",
-     "asr": "2:28 PM",
-     "maghrib": "4:45 PM",
-     "isha": "6:14 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3689,7 +1970,7 @@
     "url": "https://prayersconnect.com/mosques/84016490"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "samaha-islamic-center-of-shakopee-shakopee-mn",
@@ -3703,40 +1984,6 @@
   "tz": "America/Chicago",
   "phone": "+1-612-478-2838",
   "website": "https://www.samahaislamiccenter.org/",
-  "masjidal_id": "JdGJy5AP",
-  "jumuah": [
-   {
-    "start": "12:30 PM",
-    "start_min": 750
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:23 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:17 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:11 PM"
-    },
-    "iqamah": {
-     "fajr": "6:33 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:44 PM",
-     "maghrib": "4:52 PM",
-     "isha": "7:30 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3744,7 +1991,7 @@
     "url": "https://prayersconnect.com/mosques/84027292"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "south-metro-islamic-center-rosemount-masjid-mas-minnesota-rosemount-mn",
@@ -3757,44 +2004,6 @@
   "tz": "America/Chicago",
   "phone": "(651) 252-1186",
   "website": "https://masmn.org",
-  "masjidal_id": "3AO2BxLe",
-  "jumuah": [
-   {
-    "start": "11:30 AM",
-    "start_min": 690
-   },
-   {
-    "start": "12:30 PM",
-    "start_min": 750
-   },
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:21 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:46 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:46 PM",
-     "isha": "7:00 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3802,7 +2011,7 @@
     "url": "https://prayersconnect.com/mosques/84042966"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "tawfiq-islamic-center-minneapolis-mn",
@@ -3815,40 +2024,6 @@
   "tz": "America/Chicago",
   "phone": "6517755549",
   "website": "https://www.tawfiqic.org",
-  "masjidal_id": "kK3yQyAe",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "20, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "12:30 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:50 PM",
-     "isha": "6:14 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3856,7 +2031,7 @@
     "url": "https://prayersconnect.com/mosques/84017240"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "tawhid-islamic-center-of-minnesota-st-paul-mn",
@@ -3868,29 +2043,6 @@
   "lon": -93.2057,
   "tz": "America/Chicago",
   "website": "https://tawhidic.org/",
-  "masjidal_id": "lJAmV2dR",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:15 PM",
-     "asr": "2:22 PM",
-     "maghrib": "4:40 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "12:25 PM",
-     "asr": "2:32 PM",
-     "maghrib": "4:45 PM",
-     "isha": "6:14 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3898,7 +2050,7 @@
     "url": "https://prayersconnect.com/mosques/84009886"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "the-islamic-institute-of-minnesota-burnsville-mosque-burnsville-mn",
@@ -3912,44 +2064,6 @@
   "tz": "America/Chicago",
   "phone": "+1-952-882-9343",
   "website": "https://islamicinstituteofmn.com/burnsville.html",
-  "masjidal_id": "8K9Oy8Ap",
-  "jumuah": [
-   {
-    "start": "11:00 AM",
-    "start_min": 660
-   },
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:50 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:42 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:40 AM",
-     "dhuhr": "12:26 PM",
-     "asr": "2:33 PM",
-     "maghrib": "4:52 PM",
-     "isha": "6:15 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -3957,7 +2071,7 @@
     "url": "https://prayersconnect.com/mosques/84055335"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "towhid-islamic-community-center-st-paul-mn",
@@ -3990,40 +2104,6 @@
   "tz": "America/Chicago",
   "phone": "6123881447",
   "website": "https://umatulislam.org/",
-  "masjidal_id": "0Lbk5NAo",
-  "jumuah": [
-   {
-    "start": "12:00 PM",
-    "start_min": 720
-   },
-   {
-    "start": "1:00 PM",
-    "start_min": 780
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:51 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:23 PM",
-     "maghrib": "4:41 PM",
-     "isha": "6:09 PM"
-    },
-    "iqamah": {
-     "fajr": "6:42 AM",
-     "dhuhr": "12:31 PM",
-     "asr": "2:38 PM",
-     "maghrib": "4:48 PM",
-     "isha": "6:19 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
   "timetables": [
    {
     "name": "PrayersConnect",
@@ -4031,7 +2111,7 @@
     "url": "https://prayersconnect.com/mosques/84021569"
    }
   ],
-  "live": true
+  "live": false
  },
  {
   "id": "willmar-islamic-center-willmar-mn",
@@ -4042,37 +2122,7 @@
   "lat": 45.1214,
   "lon": -95.0472,
   "tz": "America/Chicago",
-  "masjidal_id": "0LbpoGdo",
-  "jumuah": [
-   {
-    "start": "1:30 PM",
-    "start_min": 810
-   }
-  ],
-  "jumuah_source": "Masjidal (set by masjid)",
-  "days": [
-   {
-    "date": "Wednesday, Dec 30, 2026",
-    "hijri": "21, 1448 Rajab",
-    "adhan": {
-     "fajr": "6:30 AM",
-     "sunrise": "7:59 AM",
-     "dhuhr": "12:23 PM",
-     "asr": "2:29 PM",
-     "maghrib": "4:47 PM",
-     "isha": "6:16 PM"
-    },
-    "iqamah": {
-     "fajr": "6:50 AM",
-     "dhuhr": "12:33 PM",
-     "asr": "2:39 PM",
-     "maghrib": "4:57 PM",
-     "isha": "6:26 PM"
-    }
-   }
-  ],
-  "timing_source": "Masjidal (set by masjid)",
-  "live": true
+  "live": false
  },
  {
   "id": "wisdom-house-of-mankato-mankato-mn",
