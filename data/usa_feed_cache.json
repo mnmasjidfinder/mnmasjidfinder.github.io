@@ -82,25 +82,6 @@
   "jumuah_source": "My-Masjid (set by masjid)",
   "days": [
    {
-    "date": "Thursday, Dec 31, 2026",
-    "hijri": "",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:47 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:45 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "2:30 PM",
-     "maghrib": "4:55 PM",
-     "isha": "6:20 PM"
-    }
-   },
-   {
     "date": "Friday, Jan 1, 2027",
     "hijri": "",
     "adhan": {
@@ -212,6 +193,25 @@
      "asr": "3:00 PM",
      "maghrib": "5:01 PM",
      "isha": "6:26 PM"
+    }
+   },
+   {
+    "date": "Thursday, Jan 7, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:20 PM",
+     "asr": "2:30 PM",
+     "maghrib": "4:52 PM",
+     "isha": "6:17 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "5:02 PM",
+     "isha": "6:27 PM"
     }
    }
   ],
@@ -516,25 +516,6 @@
   "website": "https://daralfarooq.com/",
   "days": [
    {
-    "date": "Thursday, Dec 31, 2026",
-    "hijri": "",
-    "adhan": {
-     "fajr": "6:22 AM",
-     "sunrise": "7:47 AM",
-     "dhuhr": "12:16 PM",
-     "asr": "2:24 PM",
-     "maghrib": "4:45 PM",
-     "isha": "6:10 PM"
-    },
-    "iqamah": {
-     "fajr": "6:30 AM",
-     "dhuhr": "1:00 PM",
-     "asr": "2:30 PM",
-     "maghrib": "4:55 PM",
-     "isha": "6:20 PM"
-    }
-   },
-   {
     "date": "Friday, Jan 1, 2027",
     "hijri": "",
     "adhan": {
@@ -646,6 +627,25 @@
      "asr": "3:00 PM",
      "maghrib": "5:01 PM",
      "isha": "6:26 PM"
+    }
+   },
+   {
+    "date": "Thursday, Jan 7, 2027",
+    "hijri": "",
+    "adhan": {
+     "fajr": "6:23 AM",
+     "sunrise": "7:47 AM",
+     "dhuhr": "12:20 PM",
+     "asr": "2:30 PM",
+     "maghrib": "4:52 PM",
+     "isha": "6:17 PM"
+    },
+    "iqamah": {
+     "fajr": "6:30 AM",
+     "dhuhr": "1:00 PM",
+     "asr": "3:00 PM",
+     "maghrib": "5:02 PM",
+     "isha": "6:27 PM"
     }
    }
   ],
@@ -762,7 +762,7 @@
   "jumuah_source": "Mohid page",
   "days": [
    {
-    "date": "Thursday, Dec 31, 2026",
+    "date": "Friday, Jan 1, 2027",
     "adhan": {
      "fajr": "6:05 AM",
      "dhuhr": "12:16 PM",
@@ -772,14 +772,14 @@
     },
     "iqamah": {
      "fajr": "6:45 AM",
-     "dhuhr": "1:30 PM",
-     "maghrib": "4:45 PM",
-     "isha": "6:14 PM"
+     "dhuhr": "1:20 PM",
+     "asr": "3:30 PM",
+     "maghrib": "4:46 PM",
+     "isha": "7:30 PM"
     }
    }
   ],
   "timing_source": "Mohid page",
-  "iqamah_note": "Some iqamah times aren't shown because they fall outside their prayer's time today. Call or check the website.",
   "timetables": [
    {
     "name": "PrayersConnect",
